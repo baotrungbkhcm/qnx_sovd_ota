@@ -1,0 +1,13 @@
+$ offer_packages
+# started 2026-12-12T18:30:24+01:00
+total 2354
+-rw-r--r--  1 root root 122880 2026-12-12 17:03 adas-1.1.0-hang.vpkg
+-rw-r--r--  1 root root 123392 2026-12-12 17:03 adas-1.1.0-latency.vpkg
+-rw-r--r--  1 root root 123392 2026-12-12 17:03 adas-1.1.0-leak.vpkg
+-rw-r--r--  1 root root 124928 2026-12-12 17:03 adas-1.1.0-malicious.vpkg
+-rw-r--r--  1 root root 122880 2026-12-12 17:03 adas-1.1.0-segv.vpkg
+-rw-r--r--  1 root root 118272 2026-12-12 17:03 bms-1.1.0.vpkg
+-rw-r--r--  1 root root 118272 2026-12-12 17:03 hvac-1.0.9-old.vpkg
+-rw-r--r--  1 root root 118272 2026-12-12 17:03 hvac-1.1.0-tampered.vpkg
+-rw-r--r--  1 root root 118272 2026-12-12 17:03 hvac-1.1.0.vpkg
+-rw-r--r--  1 root root 118272 2026-12-12 17:03 vcu-1.1.0.vpkg

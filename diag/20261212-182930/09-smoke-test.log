@@ -1,0 +1,31 @@
+$ target_smoke
+# started 2026-12-12T18:30:06+01:00
+
+=== 1. read all apps
+{"app":"vcu","version":"1.0.0","slot":"A","role":"active","frozen":false,"pid":6950955,"seq":1032,"timestamp_ns":6512178374747,"signals":{"gear":{"value":0,"unit":"","text":"P","writable":true},"target_speed_kph":{"value":0,"unit":"km/h","writable":true},"speed_kph":{"value":0,"unit":"km/h","writable":false},"parked":{"value":1,"unit":"","writable":false}}}
+{"app":"adas","version":"1.0.0","slot":"A","role":"active","frozen":false,"pid":6950952,"seq":2065,"timestamp_ns":6512198178977,"signals":{"obstacle_distance_m":{"value":8.7091,"unit":"m","writable":false},"brake_request":{"value":1,"unit":"","writable":false},"loop_latency_us":{"value":1037.7,"unit":"us","writable":false},"latency_max_us":{"value":6962.91,"unit":"us","writable":false},"deadline_misses":{"value":4,"unit":"","writable":false},"cycles":{"value":2065,"unit":"","writable":false}}}
+{"app":"bms","version":"1.0.0","slot":"A","role":"active","frozen":false,"pid":6950953,"seq":1035,"timestamp_ns":6512206093542,"signals":{"soc_pct":{"value":77.8198,"unit":"%","writable":true},"pack_voltage_v":{"value":392.256,"unit":"V","writable":false},"current_a":{"value":61.9491,"unit":"A","writable":false},"cell_temp_c":{"value":26.7082,"unit":"C","writable":false},"energy_used_wh":{"value":1308.13,"unit":"Wh","writable":false}}}
+{"app":"hvac","version":"1.0.0","slot":"A","role":"active","frozen":false,"pid":6950954,"seq":207,"timestamp_ns":6512207756891,"signals":{"target_temp_c":{"value":22,"unit":"C","writable":true},"cabin_temp_c":{"value":24.7363,"unit":"C","writable":false},"fan_level":{"value":3,"unit":"","writable":false},"ac_on":{"value":1,"unit":"","writable":false}}}
+
+=== 1b. text command: drive at 50 km/h
+speed_kph=50
+
+=== 2. interlock: Park while moving must be rejected
+rejected as expected
+{"app":"vcu","version":"1.0.0","slot":"A","role":"active","frozen":false,"pid":6950955,"seq":2149,"timestamp_ns":6523348046531,"signals":{"gear":{"value":0,"unit":"","text":"P","writable":true},"target_speed_kph":{"value":50,"unit":"km/h","writable":true},"speed_kph":{"value":0,"unit":"km/h","writable":false},"parked":{"value":1,"unit":"","writable":false}}}
+
+=== 3. zero-disconnect hot swap of bms to the other slot and back (proxy level, ota-core state untouched)
+bms/A: freeze ok
+bms: switched to slot B
+energy before freeze=2295.46 after switch=2363.02
+result=0 checked=5 detail=ok
+app=bms active_slot=B connected=1 switches=2 forwards=533 errors=0 last_switch_us=228.5
+bms: switched to slot A
+bms/A: resume ok
+bms #95 slot A -> B (pid 7278644, v1.0.0)
+bms #146 slot B -> A (pid 6950953, v1.0.0)
+bms watch done: samples=300 errors=0 slot_changes=2
+
+=== 4. OTA through the SOVD gateway: see README (dashboard or curl)
+
+SMOKE TEST PASSED

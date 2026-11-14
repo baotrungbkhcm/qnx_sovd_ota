@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>SOVD OTA Console — QNX OS 8.0</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="logo.svg" alt="" class="brand-logo" width="34" height="34">
+      <div>
+        <h1>SOVD OTA Console</h1>
+        <p class="brand-sub" id="server-info">Connecting to gateway…</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span id="backend" class="tag" hidden></span>
+      <span id="conn" class="status status-bad" role="status" aria-live="polite">
+        <span class="status-dot"></span><span id="conn-text">offline</span>
+      </span>
+      <button id="theme-toggle" class="icon-btn" type="button" title="Switch light / dark theme" aria-label="Switch theme" data-icon="theme"></button>
+      <button id="settings-toggle" class="icon-btn" type="button" title="Connection settings" aria-label="Connection settings" aria-expanded="false" aria-controls="settings" data-icon="settings"></button>
+    </div>
+  </header>
+
+  <section id="settings" class="settings-panel" hidden>
+    <div class="settings-inner">
+      <label class="field">
+        <span class="field-label">Gateway URL</span>
+        <input id="base-url" type="url" placeholder="same origin" spellcheck="false" autocomplete="off">
+        <span class="field-hint">Leave empty to use the gateway that serves this page.</span>
+      </label>
+      <label class="field">
+        <span class="field-label">Bearer token</span>
+        <input id="token" type="password" placeholder="required for writes when the gateway uses --token-file" autocomplete="off">
+        <span class="field-hint">Stored in this browser, per gateway. Sent only with write requests.</span>
+      </label>
+    </div>
+  </section>
+
+  <main class="page">
+    <section class="overview" id="overview" aria-label="Vehicle overview"></section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Vehicle functions</h2>
+          <p class="section-sub">Each function is an isolated QNX process behind its own resource manager <code>/dev/ecu/&lt;app&gt;</code>.</p>
+        </div>
+        <p class="section-meta" id="host"></p>
+      </div>
+      <div id="apps" class="app-grid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Software updates</h2>
+          <p class="section-sub">Signed packages offered by the package store. Install runs prepare, trial and commit automatically.</p>
+        </div>
+        <div class="chips" id="upd-filter" role="group" aria-label="Filter updates by function"></div>
+      </div>
+      <div class="panel">
+        <div class="table-wrap">
+          <table id="upd-table" class="table">
+            <thead><tr><th>Package</th><th>Function</th><th>Version</th><th title="Security version (anti-rollback counter)">Sec.</th><th class="col-status">Status</th><th class="col-actions">Actions</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p id="upd-empty" class="empty">No update packages in the package store. Copy <code>.vpkg</code> files to <code>&lt;root&gt;/packages</code>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Activity</h2>
+          <p class="section-sub">Audit trail of every update request and merged slog2 logs, newest first.</p>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="tabs" role="tablist">
+          <button class="tab active" type="button" role="tab" aria-selected="true" aria-controls="tab-audit" data-tab="tab-audit">Audit trail <span id="audit-count" class="count">0</span></button>
+          <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="tab-logs" data-tab="tab-logs">System logs <span id="log-count" class="count">0</span></button>
+        </div>
+
+        <div id="tab-audit" class="tab-panel" role="tabpanel">
+          <div class="toolbar">
+            <span class="toolbar-note">Recorded by ota-core in <code>ota/audit.log</code></span>
+            <button id="audit-clear" class="btn btn-ghost btn-sm" type="button" title="Hide the current records in this dashboard (the audit log on the target is kept)">Clear view</button>
+          </div>
+          <div id="audit-scroll" class="scroll">
+            <table id="audit-table" class="table table-compact">
+              <thead><tr><th>Time (UTC)</th><th>Event</th><th>Package</th><th>Function</th><th>Result</th><th>Client</th><th>Detail</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p id="audit-empty" class="empty">No audit records yet.</p>
+        </div>
+
+        <div id="tab-logs" class="tab-panel" role="tabpanel" hidden>
+          <div class="toolbar">
+            <label class="inline-field">Source
+              <select id="log-src"><option value="">all</option></select>
+            </label>
+            <label class="inline-field">Severity
+              <select id="log-sev">
+                <option value="debug">all</option>
+                <option value="info">info and above</option>
+                <option value="warn">warn and above</option>
+                <option value="error">error and above</option>
+              </select>
+            </label>
+            <button id="log-clear" class="btn btn-ghost btn-sm" type="button" title="Hide the current entries in this dashboard (the logs on the target are kept)">Clear view</button>
+          </div>
+          <div id="log-scroll" class="scroll">
+            <table id="log-table" class="table table-compact table-mono">
+              <thead><tr><th>Time (UTC)</th><th>Severity</th><th>Source</th><th>Message</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p id="log-empty" class="empty" hidden>No log entries.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <span>QNX SOVD OTA · ASAM SOVD REST API <code>/sovd/v1</code></span>
+    <span id="poll-info"></span>
+  </footer>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

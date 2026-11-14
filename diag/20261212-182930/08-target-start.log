@@ -1,0 +1,18 @@
+$ target_start
+# started 2026-12-12T18:29:55+01:00
+HAM not available: supervision by ota-core only
+ota-core: HAM not available, supervising with waitpid() and pings
+ota-core: 4 apps, packages in /data/sovd/packages
+adas
+bms
+hvac
+vcu
+sovd-gateway 0.3.0 (qnx backend) listening on port 8080, writes are NOT authenticated
+SOVD API:  http://<target-ip>:8080/sovd/v1/apps
+Dashboard: http://<target-ip>:8080/
+Updates:   copy <id>.vpkg into /data/sovd/packages, then PUT /sovd/v1/updates/<id>/automated
+== /dev/ecu
+adas
+bms
+hvac
+vcu

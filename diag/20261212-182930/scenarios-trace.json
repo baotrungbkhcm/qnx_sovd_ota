@@ -1,0 +1,3110 @@
+[
+ {
+  "t": 1797096627.444,
+  "method": "GET",
+  "path": "/apps",
+  "body": null,
+  "status": 200,
+  "response": {
+   "items": [
+    {
+     "id": "adas",
+     "name": "adas",
+     "href": "/sovd/v1/apps/adas"
+    },
+    {
+     "id": "bms",
+     "name": "bms",
+     "href": "/sovd/v1/apps/bms"
+    },
+    {
+     "id": "hvac",
+     "name": "hvac",
+     "href": "/sovd/v1/apps/hvac"
+    },
+    {
+     "id": "vcu",
+     "name": "vcu",
+     "href": "/sovd/v1/apps/vcu"
+    }
+   ]
+  }
+ },
+ {
+  "t": 1797096627.45,
+  "method": "GET",
+  "path": "/updates",
+  "body": null,
+  "status": 200,
+  "response": {
+   "items": [
+    "adas-1.1.0-hang",
+    "adas-1.1.0-latency",
+    "adas-1.1.0-leak",
+    "adas-1.1.0-malicious",
+    "adas-1.1.0-segv",
+    "bms-1.1.0",
+    "hvac-1.0.9-old",
+    "hvac-1.1.0",
+    "hvac-1.1.0-tampered",
+    "vcu-1.1.0"
+   ]
+  }
+ },
+ {
+  "t": 1797096627.454,
+  "method": "GET",
+  "path": "/apps/adas/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "adas",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950952,
+   "uptime_ms": 30782,
+   "period_us": 5000,
+   "seq": 6148,
+   "signals": {
+    "obstacle_distance_m": {
+     "value": 21.4905,
+     "unit": "m",
+     "writable": false
+    },
+    "brake_request": {
+     "value": 0,
+     "unit": "",
+     "writable": false
+    },
+    "loop_latency_us": {
+     "value": 1139.19,
+     "unit": "us",
+     "writable": false
+    },
+    "latency_max_us": {
+     "value": 6962.91,
+     "unit": "us",
+     "writable": false
+    },
+    "deadline_misses": {
+     "value": 9,
+     "unit": "",
+     "writable": false
+    },
+    "cycles": {
+     "value": 6148,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 1,
+    "forwards": 292,
+    "forward_errors": 0,
+    "last_switch_us": 68.554
+   },
+   "faults": {
+    "active": 0,
+    "stored": 0
+   },
+   "ota": {
+    "state": "idle",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "",
+    "commits": 0,
+    "rollbacks": 0,
+    "last_rollback_us": 0,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": null
+   }
+  }
+ },
+ {
+  "t": 1797096627.458,
+  "method": "GET",
+  "path": "/apps/bms/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "bms",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950953,
+   "uptime_ms": 30784,
+   "period_us": 10000,
+   "seq": 2862,
+   "signals": {
+    "soc_pct": {
+     "value": 75.7726,
+     "unit": "%",
+     "writable": true
+    },
+    "pack_voltage_v": {
+     "value": 390.618,
+     "unit": "V",
+     "writable": false
+    },
+    "current_a": {
+     "value": 26.7376,
+     "unit": "A",
+     "writable": false
+    },
+    "cell_temp_c": {
+     "value": 27.2359,
+     "unit": "C",
+     "writable": false
+    },
+    "energy_used_wh": {
+     "value": 2536.43,
+     "unit": "Wh",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 3,
+    "forwards": 899,
+    "forward_errors": 0,
+    "last_switch_us": 101.957
+   },
+   "faults": {
+    "active": 0,
+    "stored": 0
+   },
+   "ota": {
+    "state": "idle",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "",
+    "commits": 0,
+    "rollbacks": 0,
+    "last_rollback_us": 0,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": null
+   }
+  }
+ },
+ {
+  "t": 1797096627.462,
+  "method": "GET",
+  "path": "/apps/hvac/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "hvac",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "comfort",
+   "frozen": false,
+   "pid": 6950954,
+   "uptime_ms": 30787,
+   "period_us": 50000,
+   "seq": 615,
+   "signals": {
+    "target_temp_c": {
+     "value": 22,
+     "unit": "C",
+     "writable": true
+    },
+    "cabin_temp_c": {
+     "value": 22.9736,
+     "unit": "C",
+     "writable": false
+    },
+    "fan_level": {
+     "value": 1,
+     "unit": "",
+     "writable": false
+    },
+    "ac_on": {
+     "value": 1,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 1,
+    "forwards": 292,
+    "forward_errors": 0,
+    "last_switch_us": 39.565
+   },
+   "faults": {
+    "active": 0,
+    "stored": 0
+   },
+   "ota": {
+    "state": "idle",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "",
+    "commits": 0,
+    "rollbacks": 0,
+    "last_rollback_us": 0,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": null
+   }
+  }
+ },
+ {
+  "t": 1797096627.466,
+  "method": "GET",
+  "path": "/apps/vcu/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "vcu",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950955,
+   "uptime_ms": 30789,
+   "period_us": 10000,
+   "seq": 3078,
+   "signals": {
+    "gear": {
+     "value": 0,
+     "unit": "",
+     "writable": true
+    },
+    "target_speed_kph": {
+     "value": 50,
+     "unit": "km/h",
+     "writable": true
+    },
+    "speed_kph": {
+     "value": 0,
+     "unit": "km/h",
+     "writable": false
+    },
+    "parked": {
+     "value": 1,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 1,
+    "forwards": 301,
+    "forward_errors": 0,
+    "last_switch_us": 71.831
+   },
+   "faults": {
+    "active": 0,
+    "stored": 0
+   },
+   "ota": {
+    "state": "idle",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "",
+    "commits": 0,
+    "rollbacks": 0,
+    "last_rollback_us": 0,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": null
+   }
+  }
+ },
+ {
+  "t": 1797096627.47,
+  "method": "PUT",
+  "path": "/apps/vcu/data/target_speed_kph",
+  "body": {
+   "data": 40
+  },
+  "status": 204,
+  "response": null
+ },
+ {
+  "t": 1797096627.475,
+  "method": "PUT",
+  "path": "/apps/vcu/data/gear",
+  "body": {
+   "data": "D"
+  },
+  "status": 204,
+  "response": null
+ },
+ {
+  "t": 1797096629.007,
+  "method": "PUT",
+  "path": "/updates/bms-1.1.0/automated",
+  "body": null,
+  "status": 202,
+  "response": null
+ },
+ {
+  "t": 1797096629.031,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "prepare",
+   "status": "inProgress",
+   "progress": 10,
+   "step": "verifying package"
+  }
+ },
+ {
+  "t": 1797096629.554,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "prepare",
+   "status": "failed",
+   "progress": 40,
+   "step": "checking preconditions",
+   "error": {
+    "error_code": "precondition-not-fulfilled",
+    "vendor_code": "OTA-0010",
+    "message": "safety function: vehicle must be parked (gear P, standstill)"
+   }
+  }
+ },
+ {
+  "t": 1797096629.574,
+  "method": "PUT",
+  "path": "/updates/hvac-1.1.0/automated",
+  "body": null,
+  "status": 202,
+  "response": null
+ },
+ {
+  "t": 1797096629.598,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "prepare",
+   "status": "inProgress",
+   "progress": 10,
+   "step": "verifying package"
+  }
+ },
+ {
+  "t": 1797096630.138,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 31,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096630.696,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 35,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096631.239,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 38,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096631.775,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 41,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096632.282,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 45,
+   "step": "trial: healthy for 2 of 10 s"
+  }
+ },
+ {
+  "t": 1797096632.811,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 48,
+   "step": "trial: healthy for 2 of 10 s"
+  }
+ },
+ {
+  "t": 1797096633.342,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 52,
+   "step": "trial: healthy for 3 of 10 s"
+  }
+ },
+ {
+  "t": 1797096633.863,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 55,
+   "step": "trial: healthy for 3 of 10 s"
+  }
+ },
+ {
+  "t": 1797096634.38,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 59,
+   "step": "trial: healthy for 4 of 10 s"
+  }
+ },
+ {
+  "t": 1797096634.898,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 62,
+   "step": "trial: healthy for 5 of 10 s"
+  }
+ },
+ {
+  "t": 1797096635.424,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 65,
+   "step": "trial: healthy for 5 of 10 s"
+  }
+ },
+ {
+  "t": 1797096635.93,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 69,
+   "step": "trial: healthy for 6 of 10 s"
+  }
+ },
+ {
+  "t": 1797096636.45,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 72,
+   "step": "trial: healthy for 6 of 10 s"
+  }
+ },
+ {
+  "t": 1797096636.972,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 75,
+   "step": "trial: healthy for 7 of 10 s"
+  }
+ },
+ {
+  "t": 1797096637.51,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 79,
+   "step": "trial: healthy for 7 of 10 s"
+  }
+ },
+ {
+  "t": 1797096638.033,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 82,
+   "step": "trial: healthy for 8 of 10 s"
+  }
+ },
+ {
+  "t": 1797096638.565,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 85,
+   "step": "trial: healthy for 8 of 10 s"
+  }
+ },
+ {
+  "t": 1797096639.079,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 89,
+   "step": "trial: healthy for 9 of 10 s"
+  }
+ },
+ {
+  "t": 1797096639.603,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 93,
+   "step": "trial: healthy for 9 of 10 s"
+  }
+ },
+ {
+  "t": 1797096640.137,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "completed",
+   "progress": 100,
+   "step": "committed, slot B active"
+  }
+ },
+ {
+  "t": 1797096640.168,
+  "method": "PUT",
+  "path": "/apps/vcu/data/target_speed_kph",
+  "body": {
+   "data": 0
+  },
+  "status": 204,
+  "response": null
+ },
+ {
+  "t": 1797096640.193,
+  "method": "GET",
+  "path": "/apps/vcu/data/speed_kph",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "speed_kph",
+   "data": 39.7
+  }
+ },
+ {
+  "t": 1797096640.519,
+  "method": "GET",
+  "path": "/apps/vcu/data/speed_kph",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "speed_kph",
+   "data": 34.75
+  }
+ },
+ {
+  "t": 1797096640.842,
+  "method": "GET",
+  "path": "/apps/vcu/data/speed_kph",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "speed_kph",
+   "data": 29.95
+  }
+ },
+ {
+  "t": 1797096641.22,
+  "method": "GET",
+  "path": "/apps/vcu/data/speed_kph",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "speed_kph",
+   "data": 24.25
+  }
+ },
+ {
+  "t": 1797096641.537,
+  "method": "GET",
+  "path": "/apps/vcu/data/speed_kph",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "speed_kph",
+   "data": 19.45
+  }
+ },
+ {
+  "t": 1797096641.859,
+  "method": "GET",
+  "path": "/apps/vcu/data/speed_kph",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "speed_kph",
+   "data": 14.65
+  }
+ },
+ {
+  "t": 1797096642.177,
+  "method": "GET",
+  "path": "/apps/vcu/data/speed_kph",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "speed_kph",
+   "data": 10
+  }
+ },
+ {
+  "t": 1797096642.55,
+  "method": "GET",
+  "path": "/apps/vcu/data/speed_kph",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "speed_kph",
+   "data": 4.45
+  }
+ },
+ {
+  "t": 1797096642.88,
+  "method": "GET",
+  "path": "/apps/vcu/data/speed_kph",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "speed_kph",
+   "data": 0
+  }
+ },
+ {
+  "t": 1797096642.898,
+  "method": "PUT",
+  "path": "/apps/vcu/data/gear",
+  "body": {
+   "data": "P"
+  },
+  "status": 204,
+  "response": null
+ },
+ {
+  "t": 1797096642.922,
+  "method": "GET",
+  "path": "/apps/vcu/data/parked",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "parked",
+   "data": 1
+  }
+ },
+ {
+  "t": 1797096642.938,
+  "method": "GET",
+  "path": "/apps/vcu/data/parked",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "parked",
+   "data": 1
+  }
+ },
+ {
+  "t": 1797096642.964,
+  "method": "GET",
+  "path": "/apps/vcu/data/speed_kph",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "speed_kph",
+   "data": 0
+  }
+ },
+ {
+  "t": 1797096642.985,
+  "method": "GET",
+  "path": "/apps/vcu/data/parked",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "parked",
+   "data": 1
+  }
+ },
+ {
+  "t": 1797096643.006,
+  "method": "GET",
+  "path": "/apps/bms/data/soc_pct",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "soc_pct",
+   "data": 72.7711
+  }
+ },
+ {
+  "t": 1797096643.031,
+  "method": "PUT",
+  "path": "/updates/bms-1.1.0/automated",
+  "body": null,
+  "status": 202,
+  "response": null
+ },
+ {
+  "t": 1797096643.049,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "prepare",
+   "status": "inProgress",
+   "progress": 10,
+   "step": "verifying package"
+  }
+ },
+ {
+  "t": 1797096643.561,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 31,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096644.088,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 35,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096644.6,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 38,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096645.13,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 41,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096645.658,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 44,
+   "step": "trial: healthy for 2 of 10 s"
+  }
+ },
+ {
+  "t": 1797096646.182,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 48,
+   "step": "trial: healthy for 2 of 10 s"
+  }
+ },
+ {
+  "t": 1797096646.71,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 51,
+   "step": "trial: healthy for 3 of 10 s"
+  }
+ },
+ {
+  "t": 1797096647.236,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 55,
+   "step": "trial: healthy for 3 of 10 s"
+  }
+ },
+ {
+  "t": 1797096647.758,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 58,
+   "step": "trial: healthy for 4 of 10 s"
+  }
+ },
+ {
+  "t": 1797096648.288,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 61,
+   "step": "trial: healthy for 4 of 10 s"
+  }
+ },
+ {
+  "t": 1797096648.814,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 65,
+   "step": "trial: healthy for 5 of 10 s"
+  }
+ },
+ {
+  "t": 1797096649.378,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 68,
+   "step": "trial: healthy for 5 of 10 s"
+  }
+ },
+ {
+  "t": 1797096649.893,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 72,
+   "step": "trial: healthy for 6 of 10 s"
+  }
+ },
+ {
+  "t": 1797096650.521,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 76,
+   "step": "trial: healthy for 7 of 10 s"
+  }
+ },
+ {
+  "t": 1797096651.108,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 80,
+   "step": "trial: healthy for 7 of 10 s"
+  }
+ },
+ {
+  "t": 1797096651.62,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 83,
+   "step": "trial: healthy for 8 of 10 s"
+  }
+ },
+ {
+  "t": 1797096652.138,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 86,
+   "step": "trial: healthy for 8 of 10 s"
+  }
+ },
+ {
+  "t": 1797096652.687,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 90,
+   "step": "trial: healthy for 9 of 10 s"
+  }
+ },
+ {
+  "t": 1797096653.207,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 93,
+   "step": "trial: healthy for 9 of 10 s"
+  }
+ },
+ {
+  "t": 1797096653.716,
+  "method": "GET",
+  "path": "/updates/bms-1.1.0/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "completed",
+   "progress": 100,
+   "step": "committed, slot B active"
+  }
+ },
+ {
+  "t": 1797096653.721,
+  "method": "GET",
+  "path": "/apps/bms/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "bms",
+   "version": "1.1.0",
+   "slot": "B",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 7491613,
+   "uptime_ms": 10420,
+   "period_us": 10000,
+   "seq": 5477,
+   "signals": {
+    "soc_pct": {
+     "value": 71.6055,
+     "unit": "%",
+     "writable": true
+    },
+    "pack_voltage_v": {
+     "value": 387.284,
+     "unit": "V",
+     "writable": false
+    },
+    "current_a": {
+     "value": 15.0216,
+     "unit": "A",
+     "writable": false
+    },
+    "cell_temp_c": {
+     "value": 28.37,
+     "unit": "C",
+     "writable": false
+    },
+    "energy_used_wh": {
+     "value": 5036.72,
+     "unit": "Wh",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "B",
+    "connected": true,
+    "switch_count": 4,
+    "forwards": 1442,
+    "forward_errors": 0,
+    "last_switch_us": 929.759
+   },
+   "faults": {
+    "active": 0,
+    "stored": 1
+   },
+   "ota": {
+    "state": "idle",
+    "active_slot": "B",
+    "active_version": "1.1.0",
+    "security_version": 2,
+    "package_id": "bms-1.1.0",
+    "commits": 1,
+    "rollbacks": 0,
+    "last_rollback_us": 0,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": {
+     "code": "OTA-0010",
+     "name": "Update precondition not fulfilled",
+     "detail": "safety function: vehicle must be parked (gear P, standstill)"
+    }
+   }
+  }
+ },
+ {
+  "t": 1797096653.725,
+  "method": "GET",
+  "path": "/apps/bms/data/soc_pct",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "soc_pct",
+   "data": 71.6049
+  }
+ },
+ {
+  "t": 1797096653.729,
+  "method": "GET",
+  "path": "/apps/adas/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "adas",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950952,
+   "uptime_ms": 56967,
+   "period_us": 5000,
+   "seq": 11382,
+   "signals": {
+    "obstacle_distance_m": {
+     "value": 11.791,
+     "unit": "m",
+     "writable": false
+    },
+    "brake_request": {
+     "value": 0,
+     "unit": "",
+     "writable": false
+    },
+    "loop_latency_us": {
+     "value": 936.361,
+     "unit": "us",
+     "writable": false
+    },
+    "latency_max_us": {
+     "value": 6962.91,
+     "unit": "us",
+     "writable": false
+    },
+    "deadline_misses": {
+     "value": 14,
+     "unit": "",
+     "writable": false
+    },
+    "cycles": {
+     "value": 11382,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 1,
+    "forwards": 548,
+    "forward_errors": 0,
+    "last_switch_us": 68.554
+   },
+   "faults": {
+    "active": 0,
+    "stored": 0
+   },
+   "ota": {
+    "state": "idle",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "",
+    "commits": 0,
+    "rollbacks": 0,
+    "last_rollback_us": 0,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": null
+   }
+  }
+ },
+ {
+  "t": 1797096653.738,
+  "method": "PUT",
+  "path": "/updates/adas-1.1.0-segv/automated",
+  "body": null,
+  "status": 202,
+  "response": null
+ },
+ {
+  "t": 1797096653.744,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-segv/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "prepare",
+   "status": "inProgress",
+   "progress": 10,
+   "step": "verifying package"
+  }
+ },
+ {
+  "t": 1797096654.261,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-segv/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 31,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096654.934,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-segv/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 35,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096655.45,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-segv/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 39,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096655.987,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-segv/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 42,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096656.509,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-segv/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 46,
+   "step": "trial: healthy for 2 of 10 s"
+  }
+ },
+ {
+  "t": 1797096657.031,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-segv/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 49,
+   "step": "trial: healthy for 3 of 10 s"
+  }
+ },
+ {
+  "t": 1797096657.635,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-segv/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "failed",
+   "progress": 49,
+   "step": "rolled back to slot A",
+   "error": {
+    "error_code": "vendor-specific",
+    "vendor_code": "OTA-0020",
+    "message": "trial worker terminated by signal 11"
+   }
+  }
+ },
+ {
+  "t": 1797096657.656,
+  "method": "GET",
+  "path": "/apps/adas/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "adas",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950952,
+   "uptime_ms": 60869,
+   "period_us": 5000,
+   "seq": 11526,
+   "signals": {
+    "obstacle_distance_m": {
+     "value": 7.86264,
+     "unit": "m",
+     "writable": false
+    },
+    "brake_request": {
+     "value": 1,
+     "unit": "",
+     "writable": false
+    },
+    "loop_latency_us": {
+     "value": 1486.57,
+     "unit": "us",
+     "writable": false
+    },
+    "latency_max_us": {
+     "value": 6962.91,
+     "unit": "us",
+     "writable": false
+    },
+    "deadline_misses": {
+     "value": 14,
+     "unit": "",
+     "writable": false
+    },
+    "cycles": {
+     "value": 11526,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 3,
+    "forwards": 635,
+    "forward_errors": 2,
+    "last_switch_us": 331.975
+   },
+   "faults": {
+    "active": 0,
+    "stored": 1
+   },
+   "ota": {
+    "state": "rolled_back",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "adas-1.1.0-segv",
+    "commits": 0,
+    "rollbacks": 1,
+    "last_rollback_us": 28076,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": {
+     "code": "OTA-0020",
+     "name": "Trial version crashed",
+     "detail": "trial worker terminated by signal 11"
+    }
+   }
+  }
+ },
+ {
+  "t": 1797096657.672,
+  "method": "GET",
+  "path": "/apps/adas/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "adas",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950952,
+   "uptime_ms": 60887,
+   "period_us": 5000,
+   "seq": 11530,
+   "signals": {
+    "obstacle_distance_m": {
+     "value": 7.77541,
+     "unit": "m",
+     "writable": false
+    },
+    "brake_request": {
+     "value": 1,
+     "unit": "",
+     "writable": false
+    },
+    "loop_latency_us": {
+     "value": 1835.94,
+     "unit": "us",
+     "writable": false
+    },
+    "latency_max_us": {
+     "value": 6962.91,
+     "unit": "us",
+     "writable": false
+    },
+    "deadline_misses": {
+     "value": 14,
+     "unit": "",
+     "writable": false
+    },
+    "cycles": {
+     "value": 11530,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 3,
+    "forwards": 637,
+    "forward_errors": 2,
+    "last_switch_us": 331.975
+   },
+   "faults": {
+    "active": 0,
+    "stored": 1
+   },
+   "ota": {
+    "state": "rolled_back",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "adas-1.1.0-segv",
+    "commits": 0,
+    "rollbacks": 1,
+    "last_rollback_us": 28076,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": {
+     "code": "OTA-0020",
+     "name": "Trial version crashed",
+     "detail": "trial worker terminated by signal 11"
+    }
+   }
+  }
+ },
+ {
+  "t": 1797096657.69,
+  "method": "PUT",
+  "path": "/updates/adas-1.1.0-hang/automated",
+  "body": null,
+  "status": 202,
+  "response": null
+ },
+ {
+  "t": 1797096657.705,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-hang/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "prepare",
+   "status": "inProgress",
+   "progress": 10,
+   "step": "verifying package"
+  }
+ },
+ {
+  "t": 1797096658.212,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-hang/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 31,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096658.737,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-hang/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 34,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096659.343,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-hang/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 38,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096659.863,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-hang/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 41,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096660.385,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-hang/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 44,
+   "step": "trial: healthy for 2 of 10 s"
+  }
+ },
+ {
+  "t": 1797096660.918,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-hang/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 48,
+   "step": "trial: healthy for 2 of 10 s"
+  }
+ },
+ {
+  "t": 1797096661.492,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-hang/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 52,
+   "step": "trial: healthy for 3 of 10 s"
+  }
+ },
+ {
+  "t": 1797096662.008,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-hang/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "failed",
+   "progress": 52,
+   "step": "rolled back to slot A",
+   "error": {
+    "error_code": "vendor-specific",
+    "vendor_code": "OTA-0021",
+    "message": "no answer for 699 ms"
+   }
+  }
+ },
+ {
+  "t": 1797096662.047,
+  "method": "GET",
+  "path": "/apps/adas/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "adas",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950952,
+   "uptime_ms": 65232,
+   "period_us": 5000,
+   "seq": 11659,
+   "signals": {
+    "obstacle_distance_m": {
+     "value": 5.66616,
+     "unit": "m",
+     "writable": false
+    },
+    "brake_request": {
+     "value": 1,
+     "unit": "",
+     "writable": false
+    },
+    "loop_latency_us": {
+     "value": 1260.52,
+     "unit": "us",
+     "writable": false
+    },
+    "latency_max_us": {
+     "value": 6962.91,
+     "unit": "us",
+     "writable": false
+    },
+    "deadline_misses": {
+     "value": 14,
+     "unit": "",
+     "writable": false
+    },
+    "cycles": {
+     "value": 11659,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 5,
+    "forwards": 741,
+    "forward_errors": 2,
+    "last_switch_us": 1047.3
+   },
+   "faults": {
+    "active": 0,
+    "stored": 3
+   },
+   "ota": {
+    "state": "rolled_back",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "adas-1.1.0-hang",
+    "commits": 0,
+    "rollbacks": 2,
+    "last_rollback_us": 25704,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": {
+     "code": "OTA-0021",
+     "name": "Trial version not responding",
+     "detail": "no answer for 699 ms"
+    }
+   }
+  }
+ },
+ {
+  "t": 1797096662.066,
+  "method": "GET",
+  "path": "/apps/adas/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "adas",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950952,
+   "uptime_ms": 65269,
+   "period_us": 5000,
+   "seq": 11666,
+   "signals": {
+    "obstacle_distance_m": {
+     "value": 5.59222,
+     "unit": "m",
+     "writable": false
+    },
+    "brake_request": {
+     "value": 1,
+     "unit": "",
+     "writable": false
+    },
+    "loop_latency_us": {
+     "value": 1248.38,
+     "unit": "us",
+     "writable": false
+    },
+    "latency_max_us": {
+     "value": 6962.91,
+     "unit": "us",
+     "writable": false
+    },
+    "deadline_misses": {
+     "value": 14,
+     "unit": "",
+     "writable": false
+    },
+    "cycles": {
+     "value": 11666,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 5,
+    "forwards": 743,
+    "forward_errors": 2,
+    "last_switch_us": 1047.3
+   },
+   "faults": {
+    "active": 0,
+    "stored": 3
+   },
+   "ota": {
+    "state": "rolled_back",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "adas-1.1.0-hang",
+    "commits": 0,
+    "rollbacks": 2,
+    "last_rollback_us": 25704,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": {
+     "code": "OTA-0021",
+     "name": "Trial version not responding",
+     "detail": "no answer for 699 ms"
+    }
+   }
+  }
+ },
+ {
+  "t": 1797096662.089,
+  "method": "PUT",
+  "path": "/updates/adas-1.1.0-latency/automated",
+  "body": null,
+  "status": 202,
+  "response": null
+ },
+ {
+  "t": 1797096662.171,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-latency/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 0,
+   "step": "re-verifying installed slot"
+  }
+ },
+ {
+  "t": 1797096662.698,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-latency/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 31,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096663.219,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-latency/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 35,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096663.822,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-latency/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 39,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096664.344,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-latency/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 42,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096664.859,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-latency/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 46,
+   "step": "trial: healthy for 2 of 10 s"
+  }
+ },
+ {
+  "t": 1797096665.38,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-latency/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "failed",
+   "progress": 48,
+   "step": "rolled back to slot A",
+   "error": {
+    "error_code": "vendor-specific",
+    "vendor_code": "OTA-0022",
+    "message": "16 real-time deadline misses in 498 cycles during trial (allowed 4)"
+   }
+  }
+ },
+ {
+  "t": 1797096665.398,
+  "method": "GET",
+  "path": "/apps/adas/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "adas",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950952,
+   "uptime_ms": 68597,
+   "period_us": 5000,
+   "seq": 11714,
+   "signals": {
+    "obstacle_distance_m": {
+     "value": 5.20154,
+     "unit": "m",
+     "writable": false
+    },
+    "brake_request": {
+     "value": 1,
+     "unit": "",
+     "writable": false
+    },
+    "loop_latency_us": {
+     "value": 1015.58,
+     "unit": "us",
+     "writable": false
+    },
+    "latency_max_us": {
+     "value": 6962.91,
+     "unit": "us",
+     "writable": false
+    },
+    "deadline_misses": {
+     "value": 14,
+     "unit": "",
+     "writable": false
+    },
+    "cycles": {
+     "value": 11714,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 7,
+    "forwards": 830,
+    "forward_errors": 2,
+    "last_switch_us": 205.632
+   },
+   "faults": {
+    "active": 0,
+    "stored": 4
+   },
+   "ota": {
+    "state": "rolled_back",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "adas-1.1.0-latency",
+    "commits": 0,
+    "rollbacks": 3,
+    "last_rollback_us": 22730,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": {
+     "code": "OTA-0022",
+     "name": "Trial version health check failed",
+     "detail": "16 real-time deadline misses in 498 cycles during trial (allowed 4)"
+    }
+   }
+  }
+ },
+ {
+  "t": 1797096665.419,
+  "method": "GET",
+  "path": "/apps/adas/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "adas",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950952,
+   "uptime_ms": 68619,
+   "period_us": 5000,
+   "seq": 11718,
+   "signals": {
+    "obstacle_distance_m": {
+     "value": 5.17821,
+     "unit": "m",
+     "writable": false
+    },
+    "brake_request": {
+     "value": 1,
+     "unit": "",
+     "writable": false
+    },
+    "loop_latency_us": {
+     "value": 1525.02,
+     "unit": "us",
+     "writable": false
+    },
+    "latency_max_us": {
+     "value": 6962.91,
+     "unit": "us",
+     "writable": false
+    },
+    "deadline_misses": {
+     "value": 14,
+     "unit": "",
+     "writable": false
+    },
+    "cycles": {
+     "value": 11718,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 7,
+    "forwards": 832,
+    "forward_errors": 2,
+    "last_switch_us": 205.632
+   },
+   "faults": {
+    "active": 0,
+    "stored": 4
+   },
+   "ota": {
+    "state": "rolled_back",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "adas-1.1.0-latency",
+    "commits": 0,
+    "rollbacks": 3,
+    "last_rollback_us": 22730,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": {
+     "code": "OTA-0022",
+     "name": "Trial version health check failed",
+     "detail": "16 real-time deadline misses in 498 cycles during trial (allowed 4)"
+    }
+   }
+  }
+ },
+ {
+  "t": 1797096665.43,
+  "method": "PUT",
+  "path": "/updates/adas-1.1.0-leak/automated",
+  "body": null,
+  "status": 202,
+  "response": null
+ },
+ {
+  "t": 1797096665.437,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-leak/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "prepare",
+   "status": "inProgress",
+   "progress": 10,
+   "step": "verifying package"
+  }
+ },
+ {
+  "t": 1797096665.956,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-leak/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 31,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096666.474,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-leak/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 34,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096666.995,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-leak/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 37,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096667.517,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-leak/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 41,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096668.042,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-leak/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 44,
+   "step": "trial: healthy for 2 of 10 s"
+  }
+ },
+ {
+  "t": 1797096668.549,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-leak/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 48,
+   "step": "trial: healthy for 2 of 10 s"
+  }
+ },
+ {
+  "t": 1797096669.073,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-leak/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 51,
+   "step": "trial: healthy for 3 of 10 s"
+  }
+ },
+ {
+  "t": 1797096669.59,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-leak/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "failed",
+   "progress": 52,
+   "step": "rolled back to slot A",
+   "error": {
+    "error_code": "vendor-specific",
+    "vendor_code": "OTA-0022",
+    "message": "memory grew by 2176 KiB during trial (limit 2048 KiB)"
+   }
+  }
+ },
+ {
+  "t": 1797096669.595,
+  "method": "GET",
+  "path": "/apps/adas/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "adas",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950952,
+   "uptime_ms": 72797,
+   "period_us": 5000,
+   "seq": 11817,
+   "signals": {
+    "obstacle_distance_m": {
+     "value": 5.05838,
+     "unit": "m",
+     "writable": false
+    },
+    "brake_request": {
+     "value": 1,
+     "unit": "",
+     "writable": false
+    },
+    "loop_latency_us": {
+     "value": 892.461,
+     "unit": "us",
+     "writable": false
+    },
+    "latency_max_us": {
+     "value": 6962.91,
+     "unit": "us",
+     "writable": false
+    },
+    "deadline_misses": {
+     "value": 14,
+     "unit": "",
+     "writable": false
+    },
+    "cycles": {
+     "value": 11817,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 9,
+    "forwards": 936,
+    "forward_errors": 2,
+    "last_switch_us": 686.01
+   },
+   "faults": {
+    "active": 0,
+    "stored": 4
+   },
+   "ota": {
+    "state": "rolled_back",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "adas-1.1.0-leak",
+    "commits": 0,
+    "rollbacks": 4,
+    "last_rollback_us": 21379,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": {
+     "code": "OTA-0022",
+     "name": "Trial version health check failed",
+     "detail": "memory grew by 2176 KiB during trial (limit 2048 KiB)"
+    }
+   }
+  }
+ },
+ {
+  "t": 1797096669.603,
+  "method": "GET",
+  "path": "/apps/adas/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "adas",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950952,
+   "uptime_ms": 72805,
+   "period_us": 5000,
+   "seq": 11818,
+   "signals": {
+    "obstacle_distance_m": {
+     "value": 5.06167,
+     "unit": "m",
+     "writable": false
+    },
+    "brake_request": {
+     "value": 1,
+     "unit": "",
+     "writable": false
+    },
+    "loop_latency_us": {
+     "value": 877.049,
+     "unit": "us",
+     "writable": false
+    },
+    "latency_max_us": {
+     "value": 6962.91,
+     "unit": "us",
+     "writable": false
+    },
+    "deadline_misses": {
+     "value": 14,
+     "unit": "",
+     "writable": false
+    },
+    "cycles": {
+     "value": 11818,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 9,
+    "forwards": 938,
+    "forward_errors": 2,
+    "last_switch_us": 686.01
+   },
+   "faults": {
+    "active": 0,
+    "stored": 4
+   },
+   "ota": {
+    "state": "rolled_back",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "adas-1.1.0-leak",
+    "commits": 0,
+    "rollbacks": 4,
+    "last_rollback_us": 21379,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": {
+     "code": "OTA-0022",
+     "name": "Trial version health check failed",
+     "detail": "memory grew by 2176 KiB during trial (limit 2048 KiB)"
+    }
+   }
+  }
+ },
+ {
+  "t": 1797096669.613,
+  "method": "PUT",
+  "path": "/updates/adas-1.1.0-malicious/automated",
+  "body": null,
+  "status": 202,
+  "response": null
+ },
+ {
+  "t": 1797096669.62,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-malicious/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "prepare",
+   "status": "inProgress",
+   "progress": 10,
+   "step": "verifying package"
+  }
+ },
+ {
+  "t": 1797096670.148,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-malicious/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 31,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096670.678,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-malicious/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 34,
+   "step": "trial: healthy for 0 of 10 s"
+  }
+ },
+ {
+  "t": 1797096671.197,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-malicious/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 37,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096671.714,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-malicious/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 41,
+   "step": "trial: healthy for 1 of 10 s"
+  }
+ },
+ {
+  "t": 1797096672.234,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-malicious/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 44,
+   "step": "trial: healthy for 2 of 10 s"
+  }
+ },
+ {
+  "t": 1797096672.776,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-malicious/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 48,
+   "step": "trial: healthy for 2 of 10 s"
+  }
+ },
+ {
+  "t": 1797096673.302,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-malicious/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "inProgress",
+   "progress": 51,
+   "step": "trial: healthy for 3 of 10 s"
+  }
+ },
+ {
+  "t": 1797096673.82,
+  "method": "GET",
+  "path": "/updates/adas-1.1.0-malicious/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "execute",
+   "status": "failed",
+   "progress": 51,
+   "step": "rolled back to slot A",
+   "error": {
+    "error_code": "insufficient-access-rights",
+    "vendor_code": "SEC-0001",
+    "message": "security: kill(vcu pid 6950955) denied: Operation not permitted"
+   }
+  }
+ },
+ {
+  "t": 1797096673.841,
+  "method": "GET",
+  "path": "/apps/adas/x-qnx-snapshot",
+  "body": null,
+  "status": 200,
+  "response": {
+   "id": "adas",
+   "version": "1.0.0",
+   "slot": "A",
+   "role": "active",
+   "criticality": "safety",
+   "frozen": false,
+   "pid": 6950952,
+   "uptime_ms": 77036,
+   "period_us": 5000,
+   "seq": 11963,
+   "signals": {
+    "obstacle_distance_m": {
+     "value": 6.47464,
+     "unit": "m",
+     "writable": false
+    },
+    "brake_request": {
+     "value": 1,
+     "unit": "",
+     "writable": false
+    },
+    "loop_latency_us": {
+     "value": 1502.13,
+     "unit": "us",
+     "writable": false
+    },
+    "latency_max_us": {
+     "value": 6962.91,
+     "unit": "us",
+     "writable": false
+    },
+    "deadline_misses": {
+     "value": 14,
+     "unit": "",
+     "writable": false
+    },
+    "cycles": {
+     "value": 11963,
+     "unit": "",
+     "writable": false
+    }
+   },
+   "proxy": {
+    "active_slot": "A",
+    "connected": true,
+    "switch_count": 11,
+    "forwards": 1036,
+    "forward_errors": 2,
+    "last_switch_us": 248.056
+   },
+   "faults": {
+    "active": 0,
+    "stored": 5
+   },
+   "ota": {
+    "state": "rolled_back",
+    "active_slot": "A",
+    "active_version": "factory",
+    "security_version": 1,
+    "package_id": "adas-1.1.0-malicious",
+    "commits": 0,
+    "rollbacks": 5,
+    "last_rollback_us": 24578,
+    "restarts": 0,
+    "last_restart_us": 0,
+    "last_event": {
+     "code": "SEC-0001",
+     "name": "Security violation by trial version",
+     "detail": "security: kill(vcu pid 6950955) denied: Operation not permitted"
+    }
+   }
+  }
+ },
+ {
+  "t": 1797096673.858,
+  "method": "GET",
+  "path": "/apps/vcu/data",
+  "body": null,
+  "status": 200,
+  "response": {
+   "items": [
+    {
+     "id": "gear",
+     "name": "gear",
+     "category": "currentData"
+    },
+    {
+     "id": "target_speed_kph",
+     "name": "target_speed_kph",
+     "category": "currentData"
+    },
+    {
+     "id": "speed_kph",
+     "name": "speed_kph",
+     "category": "currentData"
+    },
+    {
+     "id": "parked",
+     "name": "parked",
+     "category": "currentData"
+    },
+    {
+     "id": "sw_version",
+     "name": "sw_version",
+     "category": "identData"
+    },
+    {
+     "id": "active_slot",
+     "name": "active_slot",
+     "category": "sysInfo"
+    },
+    {
+     "id": "role",
+     "name": "role",
+     "category": "sysInfo"
+    },
+    {
+     "id": "pid",
+     "name": "pid",
+     "category": "sysInfo"
+    },
+    {
+     "id": "criticality",
+     "name": "criticality",
+     "category": "sysInfo"
+    },
+    {
+     "id": "uptime_ms",
+     "name": "uptime_ms",
+     "category": "sysInfo"
+    }
+   ]
+  }
+ },
+ {
+  "t": 1797096673.876,
+  "method": "GET",
+  "path": "/apps/bms/data",
+  "body": null,
+  "status": 200,
+  "response": {
+   "items": [
+    {
+     "id": "soc_pct",
+     "name": "soc_pct",
+     "category": "currentData"
+    },
+    {
+     "id": "pack_voltage_v",
+     "name": "pack_voltage_v",
+     "category": "currentData"
+    },
+    {
+     "id": "current_a",
+     "name": "current_a",
+     "category": "currentData"
+    },
+    {
+     "id": "cell_temp_c",
+     "name": "cell_temp_c",
+     "category": "currentData"
+    },
+    {
+     "id": "energy_used_wh",
+     "name": "energy_used_wh",
+     "category": "currentData"
+    },
+    {
+     "id": "sw_version",
+     "name": "sw_version",
+     "category": "identData"
+    },
+    {
+     "id": "active_slot",
+     "name": "active_slot",
+     "category": "sysInfo"
+    },
+    {
+     "id": "role",
+     "name": "role",
+     "category": "sysInfo"
+    },
+    {
+     "id": "pid",
+     "name": "pid",
+     "category": "sysInfo"
+    },
+    {
+     "id": "criticality",
+     "name": "criticality",
+     "category": "sysInfo"
+    },
+    {
+     "id": "uptime_ms",
+     "name": "uptime_ms",
+     "category": "sysInfo"
+    }
+   ]
+  }
+ },
+ {
+  "t": 1797096673.892,
+  "method": "GET",
+  "path": "/apps/hvac/data",
+  "body": null,
+  "status": 200,
+  "response": {
+   "items": [
+    {
+     "id": "target_temp_c",
+     "name": "target_temp_c",
+     "category": "currentData"
+    },
+    {
+     "id": "cabin_temp_c",
+     "name": "cabin_temp_c",
+     "category": "currentData"
+    },
+    {
+     "id": "fan_level",
+     "name": "fan_level",
+     "category": "currentData"
+    },
+    {
+     "id": "ac_on",
+     "name": "ac_on",
+     "category": "currentData"
+    },
+    {
+     "id": "sw_version",
+     "name": "sw_version",
+     "category": "identData"
+    },
+    {
+     "id": "active_slot",
+     "name": "active_slot",
+     "category": "sysInfo"
+    },
+    {
+     "id": "role",
+     "name": "role",
+     "category": "sysInfo"
+    },
+    {
+     "id": "pid",
+     "name": "pid",
+     "category": "sysInfo"
+    },
+    {
+     "id": "criticality",
+     "name": "criticality",
+     "category": "sysInfo"
+    },
+    {
+     "id": "uptime_ms",
+     "name": "uptime_ms",
+     "category": "sysInfo"
+    }
+   ]
+  }
+ },
+ {
+  "t": 1797096674.957,
+  "method": "GET",
+  "path": "/apps/adas/faults",
+  "body": null,
+  "status": 200,
+  "response": {
+   "items": [
+    {
+     "code": "OTA-0020",
+     "fault_name": "Trial version crashed",
+     "severity": 1,
+     "status": {
+      "aggregatedStatus": "passive",
+      "testFailed": false,
+      "pendingDTC": false,
+      "confirmedDTC": true
+     },
+     "x-qnx-occurrences": 1,
+     "x-qnx-first-occurrence": "2026-12-12T17:04:04.435Z",
+     "x-qnx-last-occurrence": "2026-12-12T17:04:04.435Z"
+    },
+    {
+     "code": "ECU-0001",
+     "fault_name": "Application not responding",
+     "severity": 1,
+     "status": {
+      "aggregatedStatus": "passive",
+      "testFailed": false,
+      "pendingDTC": false,
+      "confirmedDTC": false
+     },
+     "x-qnx-occurrences": 1,
+     "x-qnx-first-occurrence": "2026-12-12T17:04:08.445Z",
+     "x-qnx-last-occurrence": "2026-12-12T17:04:08.445Z"
+    },
+    {
+     "code": "OTA-0021",
+     "fault_name": "Trial version not responding",
+     "severity": 1,
+     "status": {
+      "aggregatedStatus": "passive",
+      "testFailed": false,
+      "pendingDTC": false,
+      "confirmedDTC": true
+     },
+     "x-qnx-occurrences": 1,
+     "x-qnx-first-occurrence": "2026-12-12T17:04:08.946Z",
+     "x-qnx-last-occurrence": "2026-12-12T17:04:08.946Z"
+    },
+    {
+     "code": "OTA-0022",
+     "fault_name": "Trial version health check failed",
+     "severity": 1,
+     "status": {
+      "aggregatedStatus": "passive",
+      "testFailed": false,
+      "pendingDTC": false,
+      "confirmedDTC": true
+     },
+     "x-qnx-occurrences": 2,
+     "x-qnx-first-occurrence": "2026-12-12T17:04:12.527Z",
+     "x-qnx-last-occurrence": "2026-12-12T17:04:16.538Z"
+    },
+    {
+     "code": "SEC-0001",
+     "fault_name": "Security violation by trial version",
+     "severity": 1,
+     "status": {
+      "aggregatedStatus": "passive",
+      "testFailed": false,
+      "pendingDTC": false,
+      "confirmedDTC": true
+     },
+     "x-qnx-occurrences": 1,
+     "x-qnx-first-occurrence": "2026-12-12T17:04:20.564Z",
+     "x-qnx-last-occurrence": "2026-12-12T17:04:20.564Z"
+    }
+   ]
+  }
+ },
+ {
+  "t": 1797096675.046,
+  "method": "PUT",
+  "path": "/updates/hvac-1.1.0-tampered/prepare",
+  "body": null,
+  "status": 202,
+  "response": null
+ },
+ {
+  "t": 1797096675.055,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0-tampered/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "prepare",
+   "status": "inProgress",
+   "progress": 10,
+   "step": "verifying package"
+  }
+ },
+ {
+  "t": 1797096675.66,
+  "method": "GET",
+  "path": "/updates/hvac-1.1.0-tampered/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "prepare",
+   "status": "failed",
+   "progress": 10,
+   "step": "verifying package",
+   "error": {
+    "error_code": "vendor-specific",
+    "vendor_code": "OTA-0002",
+    "message": "SHA-512 mismatch for payload/ecu-worker"
+   }
+  }
+ },
+ {
+  "t": 1797096675.693,
+  "method": "PUT",
+  "path": "/updates/hvac-1.0.9-old/prepare",
+  "body": null,
+  "status": 202,
+  "response": null
+ },
+ {
+  "t": 1797096675.714,
+  "method": "GET",
+  "path": "/updates/hvac-1.0.9-old/status",
+  "body": null,
+  "status": 200,
+  "response": {
+   "phase": "prepare",
+   "status": "failed",
+   "progress": 10,
+   "step": "verifying package",
+   "error": {
+    "error_code": "vendor-specific",
+    "vendor_code": "OTA-0003",
+    "message": "security version 0 is lower than installed 2"
+   }
+  }
+ },
+ {
+  "t": 1797096675.742,
+  "method": "GET",
+  "path": "/x-qnx-audit",
+  "body": null,
+  "status": 200,
+  "response": {
+   "items": [
+    {
+     "time": "2026-12-12T17:04:22.000Z",
+     "event": "failed",
+     "update": "hvac-1.0.9-old",
+     "app": "hvac",
+     "result": "OTA-0003",
+     "client": "",
+     "detail": "security version 0 is lower than installed 2"
+    },
+    {
+     "time": "2026-12-12T17:04:22.000Z",
+     "event": "request",
+     "update": "hvac-1.0.9-old",
+     "app": "hvac",
+     "result": "prepare",
+     "client": "peer=192.168.52.1 auth=none uid=0 pid=7024693",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-12T17:04:22.000Z",
+     "event": "failed",
+     "update": "hvac-1.1.0-tampered",
+     "app": "hvac",
+     "result": "OTA-0002",
+     "client": "",
+     "detail": "SHA-512 mismatch for payload/ecu-worker"
+    },
+    {
+     "time": "2026-12-12T17:04:22.000Z",
+     "event": "request",
+     "update": "hvac-1.1.0-tampered",
+     "app": "hvac",
+     "result": "prepare",
+     "client": "peer=192.168.52.1 auth=none uid=0 pid=7024693",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-12T17:04:20.000Z",
+     "event": "failed",
+     "update": "adas-1.1.0-malicious",
+     "app": "adas",
+     "result": "SEC-0001",
+     "client": "",
+     "detail": "security: kill(vcu pid 6950955) denied: Operation not permitted"
+    },
+    {
+     "time": "2026-12-12T17:04:16.000Z",
+     "event": "prepared",
+     "update": "adas-1.1.0-malicious",
+     "app": "adas",
+     "result": "OK",
+     "client": "",
+     "detail": "1.1.0"
+    },
+    {
+     "time": "2026-12-12T17:04:16.000Z",
+     "event": "request",
+     "update": "adas-1.1.0-malicious",
+     "app": "adas",
+     "result": "automated",
+     "client": "peer=192.168.52.1 auth=none uid=0 pid=7024693",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-12T17:04:16.000Z",
+     "event": "failed",
+     "update": "adas-1.1.0-leak",
+     "app": "adas",
+     "result": "OTA-0022",
+     "client": "",
+     "detail": "memory grew by 2176 KiB during trial (limit 2048 KiB)"
+    },
+    {
+     "time": "2026-12-12T17:04:12.000Z",
+     "event": "prepared",
+     "update": "adas-1.1.0-leak",
+     "app": "adas",
+     "result": "OK",
+     "client": "",
+     "detail": "1.1.0"
+    },
+    {
+     "time": "2026-12-12T17:04:12.000Z",
+     "event": "request",
+     "update": "adas-1.1.0-leak",
+     "app": "adas",
+     "result": "automated",
+     "client": "peer=192.168.52.1 auth=none uid=0 pid=7024693",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-12T17:04:12.000Z",
+     "event": "failed",
+     "update": "adas-1.1.0-latency",
+     "app": "adas",
+     "result": "OTA-0022",
+     "client": "",
+     "detail": "16 real-time deadline misses in 498 cycles during trial (allowed 4)"
+    },
+    {
+     "time": "2026-12-12T17:04:09.000Z",
+     "event": "prepared",
+     "update": "adas-1.1.0-latency",
+     "app": "adas",
+     "result": "OK",
+     "client": "",
+     "detail": "1.1.0"
+    },
+    {
+     "time": "2026-12-12T17:04:09.000Z",
+     "event": "request",
+     "update": "adas-1.1.0-latency",
+     "app": "adas",
+     "result": "automated",
+     "client": "peer=192.168.52.1 auth=none uid=0 pid=7024693",
+     "detail": ""
+    },
+    {
+     "time": "2026-12-12T17:04:08.000Z",
+     "event": "failed",
+     "update": "adas-1.1.0-hang",
+     "app": "adas",
+     "result": "OTA-0021",
+     "client": "",
+     "detail": "no answer for 699 ms"
+    },
+    {
+     "time": "2026-12-12T17:04:05.000Z",
+     "event": "prepared",
+     "update": "adas-1.1.0-hang",
+     "app": "adas",
+     "result": "OK",
+     "client": "",
+     "detail": "1.1.0"
+    },
+    {
+     "time": "2026-12-12T17:04:04.000Z",
+     "event": "request",
+     "update": "adas-1.1.0-hang",
+     "app": "adas",
+     "result": "automated",
+     "client": "peer=192.168.52.1 auth=none uid=0 pid=7024693",
+     "detail": ""
+    }
+   ]
+  }
+ }
+]

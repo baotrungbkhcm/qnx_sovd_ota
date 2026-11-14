@@ -1,0 +1,31 @@
+$ target_audit
+# started 2026-12-12T18:31:25+01:00
+{"time":"2026-12-12T17:03:36Z","event":"request","pkg":"bms-1.1.0","app":"bms","result":"automated","client":"peer=192.168.52.1 auth=none uid=0 pid=7024693","detail":""}
+{"time":"2026-12-12T17:03:36Z","event":"failed","pkg":"bms-1.1.0","app":"bms","result":"OTA-0010","client":"","detail":"safety function: vehicle must be parked (gear P, standstill)"}
+{"time":"2026-12-12T17:03:36Z","event":"request","pkg":"hvac-1.1.0","app":"hvac","result":"automated","client":"peer=192.168.52.1 auth=none uid=0 pid=7024693","detail":""}
+{"time":"2026-12-12T17:03:37Z","event":"prepared","pkg":"hvac-1.1.0","app":"hvac","result":"OK","client":"","detail":"1.1.0"}
+{"time":"2026-12-12T17:03:47Z","event":"committed","pkg":"hvac-1.1.0","app":"hvac","result":"OK","client":"","detail":"v1.1.0 in slot B, security version 2"}
+{"time":"2026-12-12T17:03:50Z","event":"request","pkg":"bms-1.1.0","app":"bms","result":"automated","client":"peer=192.168.52.1 auth=none uid=0 pid=7024693","detail":""}
+{"time":"2026-12-12T17:03:50Z","event":"prepared","pkg":"bms-1.1.0","app":"bms","result":"OK","client":"","detail":"1.1.0"}
+{"time":"2026-12-12T17:04:00Z","event":"committed","pkg":"bms-1.1.0","app":"bms","result":"OK","client":"","detail":"v1.1.0 in slot B, security version 2"}
+{"time":"2026-12-12T17:04:00Z","event":"request","pkg":"adas-1.1.0-segv","app":"adas","result":"automated","client":"peer=192.168.52.1 auth=none uid=0 pid=7024693","detail":""}
+{"time":"2026-12-12T17:04:01Z","event":"prepared","pkg":"adas-1.1.0-segv","app":"adas","result":"OK","client":"","detail":"1.1.0"}
+{"time":"2026-12-12T17:04:04Z","event":"failed","pkg":"adas-1.1.0-segv","app":"adas","result":"OTA-0020","client":"","detail":"trial worker terminated by signal 11"}
+{"time":"2026-12-12T17:04:04Z","event":"request","pkg":"adas-1.1.0-hang","app":"adas","result":"automated","client":"peer=192.168.52.1 auth=none uid=0 pid=7024693","detail":""}
+{"time":"2026-12-12T17:04:05Z","event":"prepared","pkg":"adas-1.1.0-hang","app":"adas","result":"OK","client":"","detail":"1.1.0"}
+{"time":"2026-12-12T17:04:08Z","event":"failed","pkg":"adas-1.1.0-hang","app":"adas","result":"OTA-0021","client":"","detail":"no answer for 699 ms"}
+{"time":"2026-12-12T17:04:09Z","event":"request","pkg":"adas-1.1.0-latency","app":"adas","result":"automated","client":"peer=192.168.52.1 auth=none uid=0 pid=7024693","detail":""}
+{"time":"2026-12-12T17:04:09Z","event":"prepared","pkg":"adas-1.1.0-latency","app":"adas","result":"OK","client":"","detail":"1.1.0"}
+{"time":"2026-12-12T17:04:12Z","event":"failed","pkg":"adas-1.1.0-latency","app":"adas","result":"OTA-0022","client":"","detail":"16 real-time deadline misses in 498 cycles during trial (allowed 4)"}
+{"time":"2026-12-12T17:04:12Z","event":"request","pkg":"adas-1.1.0-leak","app":"adas","result":"automated","client":"peer=192.168.52.1 auth=none uid=0 pid=7024693","detail":""}
+{"time":"2026-12-12T17:04:12Z","event":"prepared","pkg":"adas-1.1.0-leak","app":"adas","result":"OK","client":"","detail":"1.1.0"}
+{"time":"2026-12-12T17:04:16Z","event":"failed","pkg":"adas-1.1.0-leak","app":"adas","result":"OTA-0022","client":"","detail":"memory grew by 2176 KiB during trial (limit 2048 KiB)"}
+{"time":"2026-12-12T17:04:16Z","event":"request","pkg":"adas-1.1.0-malicious","app":"adas","result":"automated","client":"peer=192.168.52.1 auth=none uid=0 pid=7024693","detail":""}
+{"time":"2026-12-12T17:04:16Z","event":"prepared","pkg":"adas-1.1.0-malicious","app":"adas","result":"OK","client":"","detail":"1.1.0"}
+{"time":"2026-12-12T17:04:20Z","event":"failed","pkg":"adas-1.1.0-malicious","app":"adas","result":"SEC-0001","client":"","detail":"security: kill(vcu pid 6950955) denied: Operation not permitted"}
+{"time":"2026-12-12T17:04:22Z","event":"request","pkg":"hvac-1.1.0-tampered","app":"hvac","result":"prepare","client":"peer=192.168.52.1 auth=none uid=0 pid=7024693","detail":""}
+{"time":"2026-12-12T17:04:22Z","event":"failed","pkg":"hvac-1.1.0-tampered","app":"hvac","result":"OTA-0002","client":"","detail":"SHA-512 mismatch for payload/ecu-worker"}
+{"time":"2026-12-12T17:04:22Z","event":"request","pkg":"hvac-1.0.9-old","app":"hvac","result":"prepare","client":"peer=192.168.52.1 auth=none uid=0 pid=7024693","detail":""}
+{"time":"2026-12-12T17:04:22Z","event":"failed","pkg":"hvac-1.0.9-old","app":"hvac","result":"OTA-0003","client":"","detail":"security version 0 is lower than installed 2"}
+{"time":"2026-12-12T17:04:23Z","event":"healed","pkg":"","app":"hvac","result":"OTA-0026","client":"","detail":"slot B terminated by signal 11"}
+{"time":"2026-12-12T17:04:28Z","event":"healed","pkg":"","app":"hvac","result":"OTA-0027","client":"","detail":"slot B: no answer for 1100 ms"}

@@ -1,0 +1,13 @@
+$ qnx_configure
+# started 2026-12-12T18:29:46+01:00
+-- The C compiler identification is QCC 12.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/trung/qnx800/host/linux/x86_64/usr/bin/qcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- HAM supervision disabled (libham not found or OTA_USE_HAM=OFF)
+-- secpol spawn types enabled (/home/trung/qnx800/target/qnx/x86_64/lib/libsecpol.so)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64

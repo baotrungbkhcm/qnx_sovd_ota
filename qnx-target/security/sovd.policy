@@ -1,0 +1,113 @@
+# Security policy fragment for the QNX SOVD OTA services (QNX OS 8.0 secpol language).
+#
+# Scope: the types, path attachments, channel connections and abilities of
+# OUR processes. Rules for the OS services they use (slogger2, ham, io-sock,
+# the shell running ecuctl) depend on the image and are produced by
+# secpolgenerate; see README.md "Security policy" for the workflow:
+#   mkqnximage ... --secpol=open --policy=<this file>   -> run the demo -> fetch
+#   /dev/secpolgenerate/policy -> merge -> mkqnximage --secpol=secure.
+#
+# Every long-lived process has its own type, every vehicle function two:
+# its proxy (owns /dev/ecu/<app>) and its worker (private channel, A and B slot
+# share the type). A worker may connect to nothing of ours: a malicious update
+# cannot even open another function's channel (DESIGN.md S4/S5).
+
+type ota_core_t;
+type sovd_gateway_t;
+
+type ecu_proxy_vcu_t;
+type ecu_proxy_adas_t;
+type ecu_proxy_bms_t;
+type ecu_proxy_hvac_t;
+
+type ecu_vcu_t;
+type ecu_adas_t;
+type ecu_bms_t;
+type ecu_hvac_t;
+
+# --- Workers: spawned by ota-core with secpol_posix_spawnattr_settypeid("<app>_worker") ---
+derive_type ota_core_t vcu_worker  ecu_vcu_t;
+derive_type ota_core_t adas_worker ecu_adas_t;
+derive_type ota_core_t bms_worker  ecu_bms_t;
+derive_type ota_core_t hvac_worker ecu_hvac_t;
+
+# name_attach("ecu/<app>/<slot>")
+allow_attach ecu_vcu_t  /dev/name/local/ecu/vcu/*;
+allow_attach ecu_adas_t /dev/name/local/ecu/adas/*;
+allow_attach ecu_bms_t  /dev/name/local/ecu/bms/*;
+allow_attach ecu_hvac_t /dev/name/local/ecu/hvac/*;
+
+# Real-time scheduling and pinning during start-up. ota-core starts the worker as the
+# app uid (POSIX_SPAWN_SETCRED), so it never needs setuid/setgid; it drops and locks
+# every remaining ability itself afterwards (procmgr_ability()).
+allow ecu_vcu_t self:ability  { public_channel priority:1-63 };
+allow ecu_adas_t self:ability { public_channel priority:1-63 };
+allow ecu_bms_t self:ability  { public_channel priority:1-63 };
+allow ecu_hvac_t self:ability { public_channel priority:1-63 };
+
+# The worker keeps one ability: pulses to a process with another uid, for the HAM
+# heartbeat (ham runs as root). "nonroot" grants it in both domains.
+allow ecu_vcu_t  self:ability { nonroot connection };
+allow ecu_adas_t self:ability { nonroot connection };
+allow ecu_bms_t  self:ability { nonroot connection };
+allow ecu_hvac_t self:ability { nonroot connection };
+
+# --- Proxies: started with "on -T ecu_proxy_<app>_t service-proxy --app=<app>" ---
+allow_attach ecu_proxy_vcu_t  /dev/ecu/vcu;
+allow_attach ecu_proxy_adas_t /dev/ecu/adas;
+allow_attach ecu_proxy_bms_t  /dev/ecu/bms;
+allow_attach ecu_proxy_hvac_t /dev/ecu/hvac;
+
+# public_channel/pathspace: /dev/ecu/<app>; xprocess_query: the kernel's uid of the
+# worker behind ecu/<app>/<slot> (/proc/<pid>/ctl), checked before forwarding to it.
+allow ecu_proxy_vcu_t  self:ability { public_channel pathspace xprocess_query:1101 };
+allow ecu_proxy_adas_t self:ability { public_channel pathspace xprocess_query:1102 };
+allow ecu_proxy_bms_t  self:ability { public_channel pathspace xprocess_query:1103 };
+allow ecu_proxy_hvac_t self:ability { public_channel pathspace xprocess_query:1104 };
+
+# Each proxy forwards to the workers of its own app only.
+allow ecu_proxy_vcu_t  ecu_vcu_t  : channel connect;
+allow ecu_proxy_adas_t ecu_adas_t : channel connect;
+allow ecu_proxy_bms_t  ecu_bms_t  : channel connect;
+allow ecu_proxy_hvac_t ecu_hvac_t : channel connect;
+
+# --- ota-core: started with "on -T ota_core_t ota-core" (as root) ---
+allow_attach ota_core_t /dev/name/local/ota-core;
+
+allow ota_core_t self:ability {
+    public_channel
+    pathspace
+    spawn
+    # spawn the workers with their types (derive_type above)
+    settypeid:ecu_vcu_t,ecu_adas_t,ecu_bms_t,ecu_hvac_t
+    # ... as the app uid, held until confined: no supplementary groups (setgroupspid()),
+    # root-domain abilities locked, "connection" granted for HAM (platform_qnx.c)
+    spawn_setuid:1101-1104
+    spawn_setgid:1101-1104
+    setgid
+    xprocess_able
+    able_priv
+    # SIGTERM/SIGKILL, waitpid() and /proc/<pid>/ctl of workers running as 1101-1104
+    # (also: the kernel's uid of the process behind a worker name)
+    signal
+    wait
+    xprocess_query:1101-1104
+};
+
+# Freeze/resume/ping workers, switch and read the proxies (vcu state for the policy).
+allow ota_core_t ecu_vcu_t : channel connect;
+allow ota_core_t ecu_adas_t : channel connect;
+allow ota_core_t ecu_bms_t : channel connect;
+allow ota_core_t ecu_hvac_t : channel connect;
+allow ota_core_t ecu_proxy_vcu_t : channel connect;
+allow ota_core_t ecu_proxy_adas_t : channel connect;
+allow ota_core_t ecu_proxy_bms_t : channel connect;
+allow ota_core_t ecu_proxy_hvac_t : channel connect;
+
+# --- sovd-gateway: started with "on -T sovd_gateway_t sovd-gateway" ---
+# Talks to the proxies and ota-core only, never to workers.
+allow sovd_gateway_t ecu_proxy_vcu_t : channel connect;
+allow sovd_gateway_t ecu_proxy_adas_t : channel connect;
+allow sovd_gateway_t ecu_proxy_bms_t : channel connect;
+allow sovd_gateway_t ecu_proxy_hvac_t : channel connect;
+allow sovd_gateway_t ota_core_t : channel connect;

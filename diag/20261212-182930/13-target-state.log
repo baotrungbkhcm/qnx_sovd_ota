@@ -1,0 +1,224 @@
+$ target_state
+# started 2026-12-12T18:31:24+01:00
+== uname
+QNX vm1 8.0.0 2025/07/30-19:24:08EDT x86pc x86_64
+== processes
+     pid tid name                         prio STATE          Blocked                     
+ 6950952   1 data/sovd/bin/ecu-worker      10r RECEIVE        1                           
+ 6950952   2 data/sovd/bin/ecu-worker      50f NANOSLEEP                                  
+ 6950955   1 data/sovd/bin/ecu-worker      10r RECEIVE        1                           
+ 6950955   2 data/sovd/bin/ecu-worker      40f NANOSLEEP                                  
+ 7491613   1 ta/sovd/ota/bms/B/ecu-worker  10r RECEIVE        1                           
+ 7491613   2 ta/sovd/ota/bms/B/ecu-worker  30f NANOSLEEP                                  
+ 7569441   1 a/sovd/ota/hvac/B/ecu-worker  10r RECEIVE        1                           
+ 7569441   2 a/sovd/ota/hvac/B/ecu-worker  10r NANOSLEEP                                  
+     pid tid name                         prio STATE          Blocked                     
+ 6955052   1 data/sovd/bin/service-proxy   10r RECEIVE        1                           
+ 6971438   1 data/sovd/bin/service-proxy   10r RECEIVE        1                           
+ 6987824   1 data/sovd/bin/service-proxy   10r RECEIVE        1                           
+ 7004211   1 data/sovd/bin/service-proxy   10r RECEIVE        1                           
+     pid tid name                         prio STATE          Blocked                     
+ 6930470   1 data/sovd/bin/ota-core        10r RECEIVE        1                           
+     pid tid name                         prio STATE          Blocked                     
+ 7024693   1 data/sovd/bin/sovd-gateway    10r SIGWAITINFO                                
+== arguments
+ 6930470 /data/sovd/bin/ota-core --root=/data/sovd 
+ 6950952 /data/sovd/bin/ecu-worker --config=/data/sovd/etc/ecu/adas.conf --app=adas --uid=1102 --ota_uid=0 --drop_privileges=1 --policy=fifo --priority=50 --cpu=1 --criticality=safety --heartbeat_ms=100 --slot=A --role=active --state_fd=3 --restore_fd=4 
+ 6950955 /data/sovd/bin/ecu-worker --config=/data/sovd/etc/ecu/vcu.conf --app=vcu --uid=1101 --ota_uid=0 --drop_privileges=1 --policy=fifo --priority=40 --cpu=1 --criticality=safety --heartbeat_ms=100 --slot=A --role=active --state_fd=3 --restore_fd=4 
+ 6955052 /data/sovd/bin/service-proxy --config=/data/sovd/etc/ecu/vcu.conf --app=vcu --slot=A 
+ 6971438 /data/sovd/bin/service-proxy --config=/data/sovd/etc/ecu/adas.conf --app=adas --slot=A 
+ 6987824 /data/sovd/bin/service-proxy --config=/data/sovd/etc/ecu/bms.conf --app=bms --slot=A 
+ 7004211 /data/sovd/bin/service-proxy --config=/data/sovd/etc/ecu/hvac.conf --app=hvac --slot=A 
+ 7024693 /data/sovd/bin/sovd-gateway --port=8080 --www=/data/sovd/share/dashboard 
+ 7491613 /data/sovd/ota/bms/B/ecu-worker --config=/data/sovd/etc/ecu/bms.conf --app=bms --uid=1103 --ota_uid=0 --drop_privileges=1 --policy=fifo --priority=30 --cpu=2 --criticality=safety --heartbeat_ms=100 --slot=B --role=trial --state_fd=3 --restore_fd=4 
+ 7569441 /data/sovd/ota/hvac/B/ecu-worker --config=/data/sovd/etc/ecu/hvac.conf --app=hvac --uid=1104 --ota_uid=0 --drop_privileges=1 --policy=rr --priority=10 --cpu=3 --criticality=comfort --heartbeat_ms=100 --slot=B --role=active --state_fd=3 --restore_fd=4 
+ 7626804 grep -E ecu-worker|service-proxy|ota-core|sovd-gateway|ham 
+== security types (pidin -f a_n)
+ 6930470 -                data/sovd/bin/ota-core                                                           
+ 6950952 -                data/sovd/bin/ecu-worker                                                         
+ 6950955 -                data/sovd/bin/ecu-worker                                                         
+ 6955052 -                data/sovd/bin/service-proxy                                                      
+ 6971438 -                data/sovd/bin/service-proxy                                                      
+ 6987824 -                data/sovd/bin/service-proxy                                                      
+ 7004211 -                data/sovd/bin/service-proxy                                                      
+ 7024693 -                data/sovd/bin/sovd-gateway                                                       
+ 7491613 -                data/sovd/ota/bms/B/ecu-worker                                                   
+ 7569441 -                data/sovd/ota/hvac/B/ecu-worker                                                  
+== users
+ 6930470 data/sovd/bin/ota-core                                                            1.297 
+ 6950952 data/sovd/bin/ecu-worker                                                          0.856 
+ 6950955 data/sovd/bin/ecu-worker                                                          0.233 
+ 6955052 data/sovd/bin/service-proxy                                                       0.274 
+ 6971438 data/sovd/bin/service-proxy                                                       0.298 
+ 6987824 data/sovd/bin/service-proxy                                                       0.334 
+ 7004211 data/sovd/bin/service-proxy                                                       0.239 
+ 7024693 data/sovd/bin/sovd-gateway                                                        1.339 
+ 7491613 data/sovd/ota/bms/B/ecu-worker                                                    0.199 
+ 7569441 data/sovd/ota/hvac/B/ecu-worker                                                   0.007 
+== /dev/ecu
+total 0
+crw-r--r--  1 root root 0,   1 2026-12-12 17:03 adas
+crw-r--r--  1 root root 0,   1 2026-12-12 17:03 bms
+crw-r--r--  1 root root 0,   1 2026-12-12 17:03 hvac
+crw-r--r--  1 root root 0,   1 2026-12-12 17:03 vcu
+== /dev/name/local
+/dev/name/local:
+total 0
+dr-xr-xr-x  2 root root 0 2026-12-12 17:04 ecu
+nrw-rw-rw-  1 root root 0 2026-12-12 17:04 ota-core
+
+/dev/name/local/ecu:
+total 0
+dr-xr-xr-x  2 root root 0 2026-12-12 17:04 adas
+dr-xr-xr-x  2 root root 0 2026-12-12 17:04 bms
+dr-xr-xr-x  2 root root 0 2026-12-12 17:04 hvac
+dr-xr-xr-x  2 root root 0 2026-12-12 17:04 vcu
+
+/dev/name/local/ecu/adas:
+total 0
+nrw-rw-rw-  1 root root 0 2026-12-12 17:04 A
+
+/dev/name/local/ecu/bms:
+total 0
+nrw-rw-rw-  1 root root 0 2026-12-12 17:04 B
+
+/dev/name/local/ecu/hvac:
+total 0
+nrw-rw-rw-  1 root root 0 2026-12-12 17:04 B
+
+/dev/name/local/ecu/vcu:
+total 0
+nrw-rw-rw-  1 root root 0 2026-12-12 17:04 A
+== HAM
+ls: /proc/ham: No such file or directory
+== security policy
+ls: /proc/boot/secpol.bin: No such file or directory
+ls: /dev/secpolgenerate: No such file or directory
+== ota state
+-- /data/sovd/ota/adas/state.json
+{"state":"rolled_back","active_slot":"A","trial_slot":"B","security_version":1,"package_id":"adas-1.1.0-malicious","version_A":"factory","version_B":"1.1.0","commits":0,"rollbacks":5,"trial_security_version":2}
+
+-- /data/sovd/ota/bms/state.json
+{"state":"idle","active_slot":"B","trial_slot":"A","security_version":2,"package_id":"bms-1.1.0","version_A":"factory","version_B":"1.1.0","commits":1,"rollbacks":0,"trial_security_version":2}
+
+-- /data/sovd/ota/hvac/state.json
+{"state":"idle","active_slot":"B","trial_slot":"A","security_version":2,"package_id":"hvac-1.1.0","version_A":"factory","version_B":"1.1.0","commits":1,"rollbacks":0,"trial_security_version":2}
+
+-- /data/sovd/ota/vcu/state.json
+{"state":"idle","active_slot":"A","trial_slot":"B","security_version":1,"package_id":"","version_A":"factory","version_B":"","commits":0,"rollbacks":0,"trial_security_version":0}
+
+-- /data/sovd/ota/adas/active
+A
+
+-- /data/sovd/ota/bms/active
+B
+
+-- /data/sovd/ota/hvac/active
+B
+
+-- /data/sovd/ota/vcu/active
+A
+
+== slots
+/data/sovd/ota:
+total 42
+drwxr-xr-x  3 root root 4096 2026-12-12 17:04 adas
+-rw-r--r--  1 root root 4700 2026-12-12 17:04 audit.log
+drwxr-xr-x  3 root root 4096 2026-12-12 17:04 bms
+drwxr-xr-x  3 root root 4096 2026-12-12 17:03 hvac
+drwxr-xr-x  2 root root 4096 2026-12-12 17:03 vcu
+
+/data/sovd/ota/adas:
+total 8
+drwxr-xr-x  2 root root 4096 2026-12-12 17:04 B
+-rw-r--r--  1 root root    2 2026-12-12 17:03 active
+-rw-r--r--  1 root root  211 2026-12-12 17:04 state.json
+
+/data/sovd/ota/adas/B:
+total 236
+-rwxr-xr-x  1 root root 121232 2026-12-12 17:04 ecu-worker
+-rw-r--r--  1 root root    350 2026-12-12 17:04 manifest.json
+-rw-r--r--  1 root root    129 2026-12-12 17:04 manifest.sig
+
+/data/sovd/ota/bms:
+total 8
+drwxr-xr-x  2 root root 4096 2026-12-12 17:03 B
+-rw-r--r--  1 root root    2 2026-12-12 17:04 active
+-rw-r--r--  1 root root  193 2026-12-12 17:04 state.json
+
+/data/sovd/ota/bms/B:
+total 224
+-rwxr-xr-x  1 root root 114680 2026-12-12 17:03 ecu-worker
+-rw-r--r--  1 root root    338 2026-12-12 17:03 manifest.json
+-rw-r--r--  1 root root    129 2026-12-12 17:03 manifest.sig
+
+/data/sovd/ota/hvac:
+total 8
+drwxr-xr-x  2 root root 4096 2026-12-12 17:03 B
+-rw-r--r--  1 root root    2 2026-12-12 17:03 active
+-rw-r--r--  1 root root  194 2026-12-12 17:03 state.json
+
+/data/sovd/ota/hvac/B:
+total 224
+-rwxr-xr-x  1 root root 114680 2026-12-12 17:03 ecu-worker
+-rw-r--r--  1 root root    340 2026-12-12 17:03 manifest.json
+-rw-r--r--  1 root root    129 2026-12-12 17:03 manifest.sig
+
+/data/sovd/ota/vcu:
+total 0
+-rw-r--r--  1 root root   2 2026-12-12 17:03 active
+-rw-r--r--  1 root root 179 2026-12-12 17:03 state.json
+== shared memory
+nrw-------  2 root root 2072 2026-12-12 17:03 ecu_adas_A
+nrw-------  2 root root 2072 2026-12-12 17:04 ecu_adas_B
+nrw-------  2 root root 2072 2026-12-12 17:03 ecu_bms_A
+nrw-------  2 root root 2072 2026-12-12 17:03 ecu_bms_B
+nrw-------  2 root root 2072 2026-12-12 17:03 ecu_hvac_A
+nrw-------  2 root root 2072 2026-12-12 17:03 ecu_hvac_B
+nrw-------  2 root root 2072 2026-12-12 17:03 ecu_vcu_A
+dr-xr-xr-x  2 root root    0 2026-12-12 17:04 slogger2
+total 0
+nrw-rw----+ 2 21 21 20480 2026-12-12 15:14 console.16387
+nrw-rw----+ 2 21 21 69632 2026-12-12 15:14 devb_eide.90123
+nrw-rw----+ 2 21 21 69632 2026-12-12 15:14 devb_eide.90123..0
+nrw-rw----+ 2 21 21 69632 2026-12-12 15:14 devb_eide.90123..1
+nrw-rw----+ 2 21 21 69632 2026-12-12 15:14 devc_pty.180238
+nrw-rw----+ 2 21 21 69632 2026-12-12 15:14 dhcpcd.245778
+nrw-rw----+ 2 21 21  8192 2026-12-12 15:14 dumper.184335
+nrw-rw----+ 2 21 21 20480 2026-12-12 17:03 ecu_adas_A.6950952
+nrw-rw----+ 2 21 21 20480 2026-12-12 17:03 ecu_bms_B.7491613
+nrw-rw----+ 2 21 21 20480 2026-12-12 17:03 ecu_hvac_B.7487509
+nrw-rw----+ 2 21 21 20480 2026-12-12 17:04 ecu_hvac_B.7544853
+nrw-rw----+ 2 21 21 20480 2026-12-12 17:04 ecu_hvac_B.7569441
+nrw-rw----+ 2 21 21 12288 2026-12-12 17:03 ecu_proxy_adas.6971438
+nrw-rw----+ 2 21 21 12288 2026-12-12 17:03 ecu_proxy_bms.6987824
+nrw-rw----+ 2 21 21 12288 2026-12-12 17:03 ecu_proxy_hvac.7004211
+nrw-rw----+ 2 21 21 12288 2026-12-12 17:03 ecu_proxy_vcu.6955052
+nrw-rw----+ 2 21 21 20480 2026-12-12 17:03 ecu_vcu_A.6950955
+nrw-rw----+ 2 21 21 12288 2026-12-12 15:14 fsevmgr.86022
+nrw-rw----+ 2 21 21 36864 2026-12-12 15:14 io_sock.188432
+nrw-rw----+ 2 21 21 69632 2026-12-12 15:14 io_sock.188432..0
+nrw-rw----+ 2 21 21 69632 2026-12-12 15:14 io_usb_otg.307222
+nrw-rw----+ 2 21 21 69632 2026-12-12 15:14 io_usb_otg.307222..0
+nrw-rw----+ 2 21 21 36864 2026-12-12 17:03 ota_core.6930470
+nrw-rw----+ 2 21 21 69632 2026-12-12 15:14 pci_server.28676
+nrw-rw----+ 2 21 21 69632 2026-12-12 15:14 pci_server.28676..0
+nrw-rw----+ 2 21 21 36864 2026-12-12 15:14 random.155660
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd.7544865
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd.7573525
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd_session.7516193..0
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd_session.7516193..1
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd_session.7524386
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd_session.7524386..0
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd_session.7544865
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd_session.7544865..0
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd_session.7544865..1
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd_session.7553058
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd_session.7553058..0
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd_session.7573525
+nrw-rw----+ 2 21 21 69632 2026-12-12 17:04 sshd_session.7573525..0
+== cpus
+CPU:X86_64 Release:8.0.0  FreeMem:815MB/1023MB BootTime:Dec 12 15:14:42 UTC 2026
+Processes: 52, Threads: 140
+Processor1: 656046 Intel 686 F6M165S2 2490MHz FPU 
+Processor2: 656046 Intel 686 F6M165S2 2495MHz FPU 

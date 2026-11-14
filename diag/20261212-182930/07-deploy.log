@@ -1,0 +1,96 @@
+$ deploy
+# started 2026-12-12T18:29:51+01:00
+-- HAM supervision disabled (libham not found or OTA_USE_HAM=OFF)
+-- secpol spawn types enabled (/home/trung/qnx800/target/qnx/x86_64/lib/libsecpol.so)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64
+Consolidate compiler generated dependencies of target monocypher
+Consolidate compiler generated dependencies of target ecu_common
+[  6%] Built target monocypher
+[ 21%] Built target ecu_common
+Consolidate compiler generated dependencies of target ota_lib
+Consolidate compiler generated dependencies of target sovd_core
+Consolidate compiler generated dependencies of target ecu-worker-segv
+Consolidate compiler generated dependencies of target ecu-worker
+Consolidate compiler generated dependencies of target ecu-worker-hang
+Consolidate compiler generated dependencies of target ecu-worker-malicious
+Consolidate compiler generated dependencies of target ecu-worker-v2
+Consolidate compiler generated dependencies of target ecu-worker-leak
+Consolidate compiler generated dependencies of target ecu-worker-latency
+[ 30%] Built target ota_lib
+Consolidate compiler generated dependencies of target service-proxy
+Consolidate compiler generated dependencies of target ecuctl
+[ 43%] Built target sovd_core
+[ 47%] Built target ecu-worker-segv
+[ 52%] Built target ecu-worker
+[ 56%] Built target ecu-worker-hang
+[ 60%] Built target ecu-worker-malicious
+[ 65%] Built target ecu-worker-v2
+[ 69%] Built target ecu-worker-latency
+[ 73%] Built target ecu-worker-leak
+[ 80%] Built target service-proxy
+Consolidate compiler generated dependencies of target sovd-gateway
+[ 84%] Built target ecuctl
+Consolidate compiler generated dependencies of target ota-core
+[ 91%] Built target sovd-gateway
+[100%] Built target ota-core
+-- Install configuration: "RelWithDebInfo"
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/ecu-worker
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/ecu-worker-v2
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/ecu-worker-segv
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/ecu-worker-hang
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/ecu-worker-latency
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/ecu-worker-leak
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/ecu-worker-malicious
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/service-proxy
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/ecuctl
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/sovd-gateway
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/ota-core
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/share/dashboard
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/share/dashboard/index.html
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/share/dashboard/app.js
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/share/dashboard/style.css
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/share/dashboard/logo.svg
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/start-ecus.sh
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/smoke-test.sh
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/bin/return_to_factory_state.sh
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/etc/ecu
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/etc/ecu/vcu.conf
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/etc/ecu/bms.conf
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/etc/ecu/hvac.conf
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/etc/ecu/adas.conf
+-- Installing: /home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/etc/security/sovd.policy
+Consolidate compiler generated dependencies of target monocypher
+Consolidate compiler generated dependencies of target ecu_common
+[ 18%] Built target monocypher
+[ 62%] Built target ecu_common
+Consolidate compiler generated dependencies of target ota_lib
+[ 87%] Built target ota_lib
+Consolidate compiler generated dependencies of target ota-pack
+[100%] Built target ota-pack
+/home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/demo-packages/hvac-1.1.0.vpkg: hvac-1.1.0 hvac v1.1.0 (security version 2), 1 file(s), 118272 bytes
+/home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/demo-packages/bms-1.1.0.vpkg: bms-1.1.0 bms v1.1.0 (security version 2), 1 file(s), 118272 bytes
+/home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/demo-packages/vcu-1.1.0.vpkg: vcu-1.1.0 vcu v1.1.0 (security version 2), 1 file(s), 118272 bytes
+/home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/demo-packages/adas-1.1.0-segv.vpkg: adas-1.1.0-segv adas v1.1.0 (security version 2), 1 file(s), 122880 bytes
+/home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/demo-packages/adas-1.1.0-hang.vpkg: adas-1.1.0-hang adas v1.1.0 (security version 2), 1 file(s), 122880 bytes
+/home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/demo-packages/adas-1.1.0-latency.vpkg: adas-1.1.0-latency adas v1.1.0 (security version 2), 1 file(s), 123392 bytes
+/home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/demo-packages/adas-1.1.0-leak.vpkg: adas-1.1.0-leak adas v1.1.0 (security version 2), 1 file(s), 123392 bytes
+/home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/demo-packages/adas-1.1.0-malicious.vpkg: adas-1.1.0-malicious adas v1.1.0 (security version 2), 1 file(s), 124928 bytes
+/home/trung/Desktop/qnx_global_hackathon_2026/build-qnx-x86_64/stage/demo-packages/hvac-1.0.9-old.vpkg: hvac-1.0.9-old hvac v1.0.9 (security version 0), 1 file(s), 118272 bytes
+public key: /home/trung/Desktop/qnx_global_hackathon_2026/keys/ota.pub
+total 1192
+-rw-r--r-- 1 trung trung 122880 Dec 12 18:29 adas-1.1.0-hang.vpkg
+-rw-r--r-- 1 trung trung 123392 Dec 12 18:29 adas-1.1.0-latency.vpkg
+-rw-r--r-- 1 trung trung 123392 Dec 12 18:29 adas-1.1.0-leak.vpkg
+-rw-r--r-- 1 trung trung 124928 Dec 12 18:29 adas-1.1.0-malicious.vpkg
+-rw-r--r-- 1 trung trung 122880 Dec 12 18:29 adas-1.1.0-segv.vpkg
+-rw-r--r-- 1 trung trung 118272 Dec 12 18:29 bms-1.1.0.vpkg
+-rw-r--r-- 1 trung trung 118272 Dec 12 18:29 hvac-1.0.9-old.vpkg
+-rw-r--r-- 1 trung trung 118272 Dec 12 18:29 hvac-1.1.0-tampered.vpkg
+-rw-r--r-- 1 trung trung 118272 Dec 12 18:29 hvac-1.1.0.vpkg
+-rw-r--r-- 1 trung trung 118272 Dec 12 18:29 vcu-1.1.0.vpkg
+Deployed to 192.168.52.129:/data/sovd.
+On the target:   /data/sovd/bin/start-ecus.sh
+Offer a package: cp /data/sovd/demo-packages/hvac-1.1.0.vpkg /data/sovd/packages/
+Dashboard:       http://192.168.52.129:8080/

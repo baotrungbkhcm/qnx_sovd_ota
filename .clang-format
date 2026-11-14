@@ -1,0 +1,10 @@
+---
+Language: Cpp
+BasedOnStyle: Google
+# Source is C: don't re-wrap include blocks or pointer-alignment heuristics.
+DerivePointerAlignment: false
+PointerAlignment: Right
+IndentWidth: 4
+ContinuationIndentWidth: 4
+ColumnLimit: 80
+SortIncludes: false

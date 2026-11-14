@@ -1,0 +1,74 @@
+$ env_info
+# started 2026-12-12T18:29:30+01:00
+== git
+435ec8f8fac0fdd5d65612fc2fd1f34bfc28a4b0 Sat Dec 12 18:04:13 2026 +0100 Improve source code
+?? diag/20261212-182930/
+== host
+Linux trung-VirtualBox 6.8.0-139-generic #139-Ubuntu SMP PREEMPT_DYNAMIC Sat Aug  1 03:52:05 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Description:	Ubuntu 24.04.2 LTS
+== tools
+cmake version 3.22.1
+cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Python 3.12.3
+== QNX
+QNX_HOST=/home/trung/qnx800/host/linux/x86_64
+QNX_TARGET=/home/trung/qnx800/target/qnx
+cc: targets available in /home/trung/qnx800/host/linux/x86_64/etc/qcc:
+	12.2.0,gcc_ntoaarch64le
+	12.2.0,gcc_ntox86_64	(default)
+	12.2.0,gcc_ntoaarch64le_cxx
+	12.2.0,gcc_ntoaarch64le_gpp
+	12.2.0,gcc_ntox86_64_cxx
+	12.2.0,gcc_ntox86_64_gpp
+-- libraries and HAM in the SDP
+/home/trung/qnx800/target/qnx/aarch64le/lib/libsecpolev.so
+/home/trung/qnx800/target/qnx/aarch64le/lib/libsecpolev.so.1
+/home/trung/qnx800/target/qnx/aarch64le/lib/libsecpolev.so.1.sym
+/home/trung/qnx800/target/qnx/aarch64le/lib/libsecpol-gen.so
+/home/trung/qnx800/target/qnx/aarch64le/lib/libsecpol-gen.so.1
+/home/trung/qnx800/target/qnx/aarch64le/lib/libsecpol-gen.so.1.sym
+/home/trung/qnx800/target/qnx/aarch64le/lib/libsecpol.so
+/home/trung/qnx800/target/qnx/aarch64le/lib/libsecpol.so.1
+/home/trung/qnx800/target/qnx/aarch64le/lib/libsecpol.so.1.sym
+/home/trung/qnx800/target/qnx/aarch64le/lib/libslog2-extra.so
+/home/trung/qnx800/target/qnx/aarch64le/lib/libslog2-extra.so.1
+/home/trung/qnx800/target/qnx/aarch64le/lib/libslog2-extra.so.1.sym
+/home/trung/qnx800/target/qnx/aarch64le/lib/libslog2parse.so
+/home/trung/qnx800/target/qnx/aarch64le/lib/libslog2parse.so.1
+/home/trung/qnx800/target/qnx/aarch64le/lib/libslog2parse.so.1.sym
+/home/trung/qnx800/target/qnx/aarch64le/lib/libslog2shim.so
+/home/trung/qnx800/target/qnx/aarch64le/lib/libslog2shim.so.1
+/home/trung/qnx800/target/qnx/aarch64le/lib/libslog2shim.so.1.sym
+/home/trung/qnx800/target/qnx/aarch64le/lib/libslog2.so
+/home/trung/qnx800/target/qnx/aarch64le/lib/libslog2.so.1
+/home/trung/qnx800/target/qnx/aarch64le/lib/libslog2.so.1.sym
+/home/trung/qnx800/target/qnx/aarch64le/lib/libsocket.so
+/home/trung/qnx800/target/qnx/aarch64le/lib/libsocket.so.4
+/home/trung/qnx800/target/qnx/aarch64le/lib/libsocket.so.4.sym
+/home/trung/qnx800/target/qnx/x86_64/lib/libsecpolev.so
+/home/trung/qnx800/target/qnx/x86_64/lib/libsecpolev.so.1
+/home/trung/qnx800/target/qnx/x86_64/lib/libsecpolev.so.1.sym
+/home/trung/qnx800/target/qnx/x86_64/lib/libsecpol-gen.so
+/home/trung/qnx800/target/qnx/x86_64/lib/libsecpol-gen.so.1
+/home/trung/qnx800/target/qnx/x86_64/lib/libsecpol-gen.so.1.sym
+/home/trung/qnx800/target/qnx/x86_64/lib/libsecpol.so
+/home/trung/qnx800/target/qnx/x86_64/lib/libsecpol.so.1
+/home/trung/qnx800/target/qnx/x86_64/lib/libsecpol.so.1.sym
+/home/trung/qnx800/target/qnx/x86_64/lib/libslog2-extra.so
+/home/trung/qnx800/target/qnx/x86_64/lib/libslog2-extra.so.1
+/home/trung/qnx800/target/qnx/x86_64/lib/libslog2-extra.so.1.sym
+/home/trung/qnx800/target/qnx/x86_64/lib/libslog2parse.so
+/home/trung/qnx800/target/qnx/x86_64/lib/libslog2parse.so.1
+/home/trung/qnx800/target/qnx/x86_64/lib/libslog2parse.so.1.sym
+/home/trung/qnx800/target/qnx/x86_64/lib/libslog2shim.so
+/home/trung/qnx800/target/qnx/x86_64/lib/libslog2shim.so.1
+/home/trung/qnx800/target/qnx/x86_64/lib/libslog2shim.so.1.sym
+/home/trung/qnx800/target/qnx/x86_64/lib/libslog2.so
+/home/trung/qnx800/target/qnx/x86_64/lib/libslog2.so.1
+/home/trung/qnx800/target/qnx/x86_64/lib/libslog2.so.1.sym
+/home/trung/qnx800/target/qnx/x86_64/lib/libsocket.so
+/home/trung/qnx800/target/qnx/x86_64/lib/libsocket.so.4
+/home/trung/qnx800/target/qnx/x86_64/lib/libsocket.so.4.sym
+-- installed packages mentioning ham
+== target
+TARGET_IP=192.168.52.129 ARCH=x86_64 PORT=8080

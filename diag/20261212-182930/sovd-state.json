@@ -1,0 +1,723 @@
+{
+ "components": {
+  "items": [
+   {
+    "id": "os_name",
+    "name": "os_name",
+    "category": "identData"
+   },
+   {
+    "id": "os_release",
+    "name": "os_release",
+    "category": "identData"
+   },
+   {
+    "id": "machine",
+    "name": "machine",
+    "category": "identData"
+   },
+   {
+    "id": "hostname",
+    "name": "hostname",
+    "category": "identData"
+   },
+   {
+    "id": "num_cpus",
+    "name": "num_cpus",
+    "category": "sysInfo"
+   },
+   {
+    "id": "uptime_s",
+    "name": "uptime_s",
+    "category": "sysInfo"
+   }
+  ]
+ },
+ "updates": {
+  "adas-1.1.0-hang": {
+   "phase": "execute",
+   "status": "failed",
+   "progress": 52,
+   "step": "rolled back to slot A",
+   "error": {
+    "error_code": "vendor-specific",
+    "vendor_code": "OTA-0021",
+    "message": "no answer for 699 ms"
+   }
+  },
+  "adas-1.1.0-latency": {
+   "phase": "execute",
+   "status": "failed",
+   "progress": 48,
+   "step": "rolled back to slot A",
+   "error": {
+    "error_code": "vendor-specific",
+    "vendor_code": "OTA-0022",
+    "message": "16 real-time deadline misses in 498 cycles during trial (allowed 4)"
+   }
+  },
+  "adas-1.1.0-leak": {
+   "phase": "execute",
+   "status": "failed",
+   "progress": 52,
+   "step": "rolled back to slot A",
+   "error": {
+    "error_code": "vendor-specific",
+    "vendor_code": "OTA-0022",
+    "message": "memory grew by 2176 KiB during trial (limit 2048 KiB)"
+   }
+  },
+  "adas-1.1.0-malicious": {
+   "phase": "execute",
+   "status": "failed",
+   "progress": 51,
+   "step": "rolled back to slot A",
+   "error": {
+    "error_code": "insufficient-access-rights",
+    "vendor_code": "SEC-0001",
+    "message": "security: kill(vcu pid 6950955) denied: Operation not permitted"
+   }
+  },
+  "adas-1.1.0-segv": {
+   "phase": "execute",
+   "status": "failed",
+   "progress": 49,
+   "step": "rolled back to slot A",
+   "error": {
+    "error_code": "vendor-specific",
+    "vendor_code": "OTA-0020",
+    "message": "trial worker terminated by signal 11"
+   }
+  },
+  "bms-1.1.0": {
+   "phase": "execute",
+   "status": "completed",
+   "progress": 100,
+   "step": "committed, slot B active"
+  },
+  "hvac-1.0.9-old": {
+   "phase": "prepare",
+   "status": "failed",
+   "progress": 10,
+   "step": "verifying package",
+   "error": {
+    "error_code": "vendor-specific",
+    "vendor_code": "OTA-0003",
+    "message": "security version 0 is lower than installed 2"
+   }
+  },
+  "hvac-1.1.0": {
+   "phase": "execute",
+   "status": "completed",
+   "progress": 100,
+   "step": "committed, slot B active"
+  },
+  "hvac-1.1.0-tampered": {
+   "phase": "prepare",
+   "status": "failed",
+   "progress": 10,
+   "step": "verifying package",
+   "error": {
+    "error_code": "vendor-specific",
+    "vendor_code": "OTA-0002",
+    "message": "SHA-512 mismatch for payload/ecu-worker"
+   }
+  },
+  "vcu-1.1.0": {
+   "phase": "prepare",
+   "status": "pending",
+   "progress": 0,
+   "step": "available"
+  }
+ },
+ "apps": {
+  "vcu": {
+   "snapshot": {
+    "id": "vcu",
+    "version": "1.0.0",
+    "slot": "A",
+    "role": "active",
+    "criticality": "safety",
+    "frozen": false,
+    "pid": 6950955,
+    "uptime_ms": 88153,
+    "period_us": 10000,
+    "seq": 8807,
+    "signals": {
+     "gear": {
+      "value": 0,
+      "unit": "",
+      "writable": true
+     },
+     "target_speed_kph": {
+      "value": 0,
+      "unit": "km/h",
+      "writable": true
+     },
+     "speed_kph": {
+      "value": 0,
+      "unit": "km/h",
+      "writable": false
+     },
+     "parked": {
+      "value": 1,
+      "unit": "",
+      "writable": false
+     }
+    },
+    "proxy": {
+     "active_slot": "A",
+     "connected": true,
+     "switch_count": 1,
+     "forwards": 1142,
+     "forward_errors": 0,
+     "last_switch_us": 71.831
+    },
+    "faults": {
+     "active": 0,
+     "stored": 0
+    },
+    "ota": {
+     "state": "idle",
+     "active_slot": "A",
+     "active_version": "factory",
+     "security_version": 1,
+     "package_id": "",
+     "commits": 0,
+     "rollbacks": 0,
+     "last_rollback_us": 0,
+     "restarts": 0,
+     "last_restart_us": 0,
+     "last_event": null
+    }
+   },
+   "faults": {
+    "items": []
+   }
+  },
+  "adas": {
+   "snapshot": {
+    "id": "adas",
+    "version": "1.0.0",
+    "slot": "A",
+    "role": "active",
+    "criticality": "safety",
+    "frozen": false,
+    "pid": 6950952,
+    "uptime_ms": 88171,
+    "period_us": 5000,
+    "seq": 14190,
+    "signals": {
+     "obstacle_distance_m": {
+      "value": 25.1269,
+      "unit": "m",
+      "writable": false
+     },
+     "brake_request": {
+      "value": 0,
+      "unit": "",
+      "writable": false
+     },
+     "loop_latency_us": {
+      "value": 917.631,
+      "unit": "us",
+      "writable": false
+     },
+     "latency_max_us": {
+      "value": 6962.91,
+      "unit": "us",
+      "writable": false
+     },
+     "deadline_misses": {
+      "value": 14,
+      "unit": "",
+      "writable": false
+     },
+     "cycles": {
+      "value": 14190,
+      "unit": "",
+      "writable": false
+     }
+    },
+    "proxy": {
+     "active_slot": "A",
+     "connected": true,
+     "switch_count": 11,
+     "forwards": 1141,
+     "forward_errors": 2,
+     "last_switch_us": 248.056
+    },
+    "faults": {
+     "active": 0,
+     "stored": 5
+    },
+    "ota": {
+     "state": "rolled_back",
+     "active_slot": "A",
+     "active_version": "factory",
+     "security_version": 1,
+     "package_id": "adas-1.1.0-malicious",
+     "commits": 0,
+     "rollbacks": 5,
+     "last_rollback_us": 24578,
+     "restarts": 0,
+     "last_restart_us": 0,
+     "last_event": {
+      "code": "SEC-0001",
+      "name": "Security violation by trial version",
+      "detail": "security: kill(vcu pid 6950955) denied: Operation not permitted"
+     }
+    }
+   },
+   "faults": {
+    "items": [
+     {
+      "code": "OTA-0020",
+      "fault_name": "Trial version crashed",
+      "severity": 1,
+      "status": {
+       "aggregatedStatus": "passive",
+       "testFailed": false,
+       "pendingDTC": false,
+       "confirmedDTC": true
+      },
+      "x-qnx-occurrences": 1,
+      "x-qnx-first-occurrence": "2026-12-12T17:04:04.435Z",
+      "x-qnx-last-occurrence": "2026-12-12T17:04:04.435Z"
+     },
+     {
+      "code": "ECU-0001",
+      "fault_name": "Application not responding",
+      "severity": 1,
+      "status": {
+       "aggregatedStatus": "passive",
+       "testFailed": false,
+       "pendingDTC": false,
+       "confirmedDTC": false
+      },
+      "x-qnx-occurrences": 1,
+      "x-qnx-first-occurrence": "2026-12-12T17:04:08.445Z",
+      "x-qnx-last-occurrence": "2026-12-12T17:04:08.445Z"
+     },
+     {
+      "code": "OTA-0021",
+      "fault_name": "Trial version not responding",
+      "severity": 1,
+      "status": {
+       "aggregatedStatus": "passive",
+       "testFailed": false,
+       "pendingDTC": false,
+       "confirmedDTC": true
+      },
+      "x-qnx-occurrences": 1,
+      "x-qnx-first-occurrence": "2026-12-12T17:04:08.946Z",
+      "x-qnx-last-occurrence": "2026-12-12T17:04:08.946Z"
+     },
+     {
+      "code": "OTA-0022",
+      "fault_name": "Trial version health check failed",
+      "severity": 1,
+      "status": {
+       "aggregatedStatus": "passive",
+       "testFailed": false,
+       "pendingDTC": false,
+       "confirmedDTC": true
+      },
+      "x-qnx-occurrences": 2,
+      "x-qnx-first-occurrence": "2026-12-12T17:04:12.527Z",
+      "x-qnx-last-occurrence": "2026-12-12T17:04:16.538Z"
+     },
+     {
+      "code": "SEC-0001",
+      "fault_name": "Security violation by trial version",
+      "severity": 1,
+      "status": {
+       "aggregatedStatus": "passive",
+       "testFailed": false,
+       "pendingDTC": false,
+       "confirmedDTC": true
+      },
+      "x-qnx-occurrences": 1,
+      "x-qnx-first-occurrence": "2026-12-12T17:04:20.564Z",
+      "x-qnx-last-occurrence": "2026-12-12T17:04:20.564Z"
+     }
+    ]
+   }
+  },
+  "bms": {
+   "snapshot": {
+    "id": "bms",
+    "version": "1.1.0",
+    "slot": "B",
+    "role": "active",
+    "criticality": "safety",
+    "frozen": false,
+    "pid": 7491613,
+    "uptime_ms": 41642,
+    "period_us": 10000,
+    "seq": 8599,
+    "signals": {
+     "soc_pct": {
+      "value": 67.1306,
+      "unit": "%",
+      "writable": true
+     },
+     "pack_voltage_v": {
+      "value": 383.704,
+      "unit": "V",
+      "writable": false
+     },
+     "current_a": {
+      "value": 15.0815,
+      "unit": "A",
+      "writable": false
+     },
+     "cell_temp_c": {
+      "value": 28.7605,
+      "unit": "C",
+      "writable": false
+     },
+     "energy_used_wh": {
+      "value": 7721.65,
+      "unit": "Wh",
+      "writable": false
+     }
+    },
+    "proxy": {
+     "active_slot": "B",
+     "connected": true,
+     "switch_count": 4,
+     "forwards": 1907,
+     "forward_errors": 0,
+     "last_switch_us": 929.759
+    },
+    "faults": {
+     "active": 0,
+     "stored": 1
+    },
+    "ota": {
+     "state": "idle",
+     "active_slot": "B",
+     "active_version": "1.1.0",
+     "security_version": 2,
+     "package_id": "bms-1.1.0",
+     "commits": 1,
+     "rollbacks": 0,
+     "last_rollback_us": 0,
+     "restarts": 0,
+     "last_restart_us": 0,
+     "last_event": {
+      "code": "OTA-0010",
+      "name": "Update precondition not fulfilled",
+      "detail": "safety function: vehicle must be parked (gear P, standstill)"
+     }
+    }
+   },
+   "faults": {
+    "items": [
+     {
+      "code": "OTA-0010",
+      "fault_name": "Update precondition not fulfilled",
+      "severity": 1,
+      "status": {
+       "aggregatedStatus": "passive",
+       "testFailed": false,
+       "pendingDTC": false,
+       "confirmedDTC": true
+      },
+      "x-qnx-occurrences": 1,
+      "x-qnx-first-occurrence": "2026-12-12T17:03:36.832Z",
+      "x-qnx-last-occurrence": "2026-12-12T17:03:36.832Z"
+     }
+    ]
+   }
+  },
+  "hvac": {
+   "snapshot": {
+    "id": "hvac",
+    "version": "1.1.0",
+    "slot": "B",
+    "role": "active",
+    "criticality": "comfort",
+    "frozen": false,
+    "pid": 7569441,
+    "uptime_ms": 3663,
+    "period_us": 50000,
+    "seq": 1717,
+    "signals": {
+     "target_temp_c": {
+      "value": 22,
+      "unit": "C",
+      "writable": true
+     },
+     "cabin_temp_c": {
+      "value": 22.2316,
+      "unit": "C",
+      "writable": false
+     },
+     "fan_level": {
+      "value": 0,
+      "unit": "",
+      "writable": false
+     },
+     "ac_on": {
+      "value": 0,
+      "unit": "",
+      "writable": false
+     }
+    },
+    "proxy": {
+     "active_slot": "B",
+     "connected": true,
+     "switch_count": 4,
+     "forwards": 1017,
+     "forward_errors": 2,
+     "last_switch_us": 275.676
+    },
+    "faults": {
+     "active": 0,
+     "stored": 5
+    },
+    "ota": {
+     "state": "idle",
+     "active_slot": "B",
+     "active_version": "1.1.0",
+     "security_version": 2,
+     "package_id": "hvac-1.1.0",
+     "commits": 1,
+     "rollbacks": 0,
+     "last_rollback_us": 0,
+     "restarts": 2,
+     "last_restart_us": 99628,
+     "last_event": {
+      "code": "OTA-0027",
+      "name": "Committed version hung, restarted",
+      "detail": "slot B: no answer for 1100 ms"
+     }
+    }
+   },
+   "faults": {
+    "items": [
+     {
+      "code": "OTA-0002",
+      "fault_name": "Package content mismatch",
+      "severity": 1,
+      "status": {
+       "aggregatedStatus": "passive",
+       "testFailed": false,
+       "pendingDTC": false,
+       "confirmedDTC": true
+      },
+      "x-qnx-occurrences": 1,
+      "x-qnx-first-occurrence": "2026-12-12T17:04:22.574Z",
+      "x-qnx-last-occurrence": "2026-12-12T17:04:22.574Z"
+     },
+     {
+      "code": "OTA-0003",
+      "fault_name": "Downgrade rejected",
+      "severity": 1,
+      "status": {
+       "aggregatedStatus": "passive",
+       "testFailed": false,
+       "pendingDTC": false,
+       "confirmedDTC": true
+      },
+      "x-qnx-occurrences": 1,
+      "x-qnx-first-occurrence": "2026-12-12T17:04:23.075Z",
+      "x-qnx-last-occurrence": "2026-12-12T17:04:23.075Z"
+     },
+     {
+      "code": "ECU-0001",
+      "fault_name": "Application not responding",
+      "severity": 1,
+      "status": {
+       "aggregatedStatus": "passive",
+       "testFailed": false,
+       "pendingDTC": false,
+       "confirmedDTC": false
+      },
+      "x-qnx-occurrences": 2,
+      "x-qnx-first-occurrence": "2026-12-12T17:04:23.576Z",
+      "x-qnx-last-occurrence": "2026-12-12T17:04:27.111Z"
+     },
+     {
+      "code": "OTA-0026",
+      "fault_name": "Committed version crashed, restarted",
+      "severity": 1,
+      "status": {
+       "aggregatedStatus": "passive",
+       "testFailed": false,
+       "pendingDTC": false,
+       "confirmedDTC": true
+      },
+      "x-qnx-occurrences": 1,
+      "x-qnx-first-occurrence": "2026-12-12T17:04:24.096Z",
+      "x-qnx-last-occurrence": "2026-12-12T17:04:24.096Z"
+     },
+     {
+      "code": "OTA-0027",
+      "fault_name": "Committed version hung, restarted",
+      "severity": 1,
+      "status": {
+       "aggregatedStatus": "passive",
+       "testFailed": false,
+       "pendingDTC": false,
+       "confirmedDTC": true
+      },
+      "x-qnx-occurrences": 1,
+      "x-qnx-first-occurrence": "2026-12-12T17:04:28.523Z",
+      "x-qnx-last-occurrence": "2026-12-12T17:04:28.523Z"
+     }
+    ]
+   }
+  }
+ },
+ "audit": {
+  "items": [
+   {
+    "time": "2026-12-12T17:04:28.000Z",
+    "event": "healed",
+    "update": "",
+    "app": "hvac",
+    "result": "OTA-0027",
+    "client": "",
+    "detail": "slot B: no answer for 1100 ms"
+   },
+   {
+    "time": "2026-12-12T17:04:23.000Z",
+    "event": "healed",
+    "update": "",
+    "app": "hvac",
+    "result": "OTA-0026",
+    "client": "",
+    "detail": "slot B terminated by signal 11"
+   },
+   {
+    "time": "2026-12-12T17:04:22.000Z",
+    "event": "failed",
+    "update": "hvac-1.0.9-old",
+    "app": "hvac",
+    "result": "OTA-0003",
+    "client": "",
+    "detail": "security version 0 is lower than installed 2"
+   },
+   {
+    "time": "2026-12-12T17:04:22.000Z",
+    "event": "request",
+    "update": "hvac-1.0.9-old",
+    "app": "hvac",
+    "result": "prepare",
+    "client": "peer=192.168.52.1 auth=none uid=0 pid=7024693",
+    "detail": ""
+   },
+   {
+    "time": "2026-12-12T17:04:22.000Z",
+    "event": "failed",
+    "update": "hvac-1.1.0-tampered",
+    "app": "hvac",
+    "result": "OTA-0002",
+    "client": "",
+    "detail": "SHA-512 mismatch for payload/ecu-worker"
+   },
+   {
+    "time": "2026-12-12T17:04:22.000Z",
+    "event": "request",
+    "update": "hvac-1.1.0-tampered",
+    "app": "hvac",
+    "result": "prepare",
+    "client": "peer=192.168.52.1 auth=none uid=0 pid=7024693",
+    "detail": ""
+   },
+   {
+    "time": "2026-12-12T17:04:20.000Z",
+    "event": "failed",
+    "update": "adas-1.1.0-malicious",
+    "app": "adas",
+    "result": "SEC-0001",
+    "client": "",
+    "detail": "security: kill(vcu pid 6950955) denied: Operation not permitted"
+   },
+   {
+    "time": "2026-12-12T17:04:16.000Z",
+    "event": "prepared",
+    "update": "adas-1.1.0-malicious",
+    "app": "adas",
+    "result": "OK",
+    "client": "",
+    "detail": "1.1.0"
+   },
+   {
+    "time": "2026-12-12T17:04:16.000Z",
+    "event": "request",
+    "update": "adas-1.1.0-malicious",
+    "app": "adas",
+    "result": "automated",
+    "client": "peer=192.168.52.1 auth=none uid=0 pid=7024693",
+    "detail": ""
+   },
+   {
+    "time": "2026-12-12T17:04:16.000Z",
+    "event": "failed",
+    "update": "adas-1.1.0-leak",
+    "app": "adas",
+    "result": "OTA-0022",
+    "client": "",
+    "detail": "memory grew by 2176 KiB during trial (limit 2048 KiB)"
+   },
+   {
+    "time": "2026-12-12T17:04:12.000Z",
+    "event": "prepared",
+    "update": "adas-1.1.0-leak",
+    "app": "adas",
+    "result": "OK",
+    "client": "",
+    "detail": "1.1.0"
+   },
+   {
+    "time": "2026-12-12T17:04:12.000Z",
+    "event": "request",
+    "update": "adas-1.1.0-leak",
+    "app": "adas",
+    "result": "automated",
+    "client": "peer=192.168.52.1 auth=none uid=0 pid=7024693",
+    "detail": ""
+   },
+   {
+    "time": "2026-12-12T17:04:12.000Z",
+    "event": "failed",
+    "update": "adas-1.1.0-latency",
+    "app": "adas",
+    "result": "OTA-0022",
+    "client": "",
+    "detail": "16 real-time deadline misses in 498 cycles during trial (allowed 4)"
+   },
+   {
+    "time": "2026-12-12T17:04:09.000Z",
+    "event": "prepared",
+    "update": "adas-1.1.0-latency",
+    "app": "adas",
+    "result": "OK",
+    "client": "",
+    "detail": "1.1.0"
+   },
+   {
+    "time": "2026-12-12T17:04:09.000Z",
+    "event": "request",
+    "update": "adas-1.1.0-latency",
+    "app": "adas",
+    "result": "automated",
+    "client": "peer=192.168.52.1 auth=none uid=0 pid=7024693",
+    "detail": ""
+   },
+   {
+    "time": "2026-12-12T17:04:08.000Z",
+    "event": "failed",
+    "update": "adas-1.1.0-hang",
+    "app": "adas",
+    "result": "OTA-0021",
+    "client": "",
+    "detail": "no answer for 699 ms"
+   }
+  ]
+ }
+}

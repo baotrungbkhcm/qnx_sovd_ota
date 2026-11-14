@@ -1,0 +1,63 @@
+$ qnx_build
+# started 2026-12-12T18:29:46+01:00
+[  2%] Building C object CMakeFiles/ecu_common.dir/qnx-target/common/ecu_config.c.o
+[  4%] Building C object CMakeFiles/ecu_common.dir/qnx-target/common/ecu_proto.c.o
+[  8%] Building C object CMakeFiles/ecu_common.dir/qnx-target/common/ecu_state.c.o
+[ 10%] Building C object CMakeFiles/ecu_common.dir/qnx-target/common/ecu_sim.c.o
+[ 10%] Building C object CMakeFiles/monocypher.dir/third_party/monocypher/monocypher-ed25519.c.o
+[ 13%] Building C object CMakeFiles/monocypher.dir/third_party/monocypher/monocypher.c.o
+[ 15%] Building C object CMakeFiles/ecu_common.dir/qnx-target/common/jtok.c.o
+[ 17%] Building C object CMakeFiles/ecu_common.dir/qnx-target/common/sbuf.c.o
+[ 19%] Linking C static library libecu_common.a
+[ 19%] Built target ecu_common
+[ 21%] Building C object CMakeFiles/ecu-worker.dir/qnx-target/ecu-worker/main.c.o
+[ 23%] Building C object CMakeFiles/sovd_core.dir/qnx-target/sovd-gateway/fault_store.c.o
+[ 26%] Building C object CMakeFiles/sovd_core.dir/qnx-target/sovd-gateway/http.c.o
+[ 28%] Building C object CMakeFiles/sovd_core.dir/qnx-target/sovd-gateway/ratelimit.c.o
+[ 30%] Building C object CMakeFiles/ecu-worker-segv.dir/qnx-target/ecu-worker/main.c.o
+[ 32%] Building C object CMakeFiles/sovd_core.dir/qnx-target/sovd-gateway/sovd_api.c.o
+[ 34%] Building C object CMakeFiles/ecu-worker-v2.dir/qnx-target/ecu-worker/main.c.o
+[ 36%] Building C object CMakeFiles/sovd_core.dir/qnx-target/sovd-gateway/sovd_monitor.c.o
+[ 39%] Building C object CMakeFiles/ecu-worker-latency.dir/qnx-target/ecu-worker/main.c.o
+[ 41%] Building C object CMakeFiles/ecu-worker-leak.dir/qnx-target/ecu-worker/main.c.o
+[ 43%] Building C object CMakeFiles/ecu-worker-malicious.dir/qnx-target/ecu-worker/main.c.o
+[ 45%] Building C object CMakeFiles/service-proxy.dir/qnx-target/service-proxy/main.c.o
+[ 47%] Building C object CMakeFiles/service-proxy.dir/qnx-target/common/ecu_peer.c.o
+[ 50%] Building C object CMakeFiles/ecu-worker-hang.dir/qnx-target/ecu-worker/main.c.o
+[ 52%] Building C object CMakeFiles/ecuctl.dir/qnx-target/tools/ecuctl.c.o
+[ 54%] Linking C executable ecu-worker-segv
+[ 56%] Linking C executable ecu-worker-latency
+[ 58%] Linking C executable ecu-worker
+[ 58%] Built target ecu-worker-segv
+[ 60%] Linking C executable ecuctl
+[ 60%] Built target ecu-worker-latency
+[ 63%] Linking C executable ecu-worker-v2
+[ 63%] Built target ecuctl
+[ 65%] Linking C executable ecu-worker-hang
+[ 63%] Built target ecu-worker
+[ 67%] Linking C executable ecu-worker-leak
+[ 67%] Built target ecu-worker-v2
+[ 67%] Built target ecu-worker-hang
+[ 67%] Built target ecu-worker-leak
+[ 69%] Linking C executable ecu-worker-malicious
+[ 71%] Linking C executable service-proxy
+[ 71%] Built target ecu-worker-malicious
+[ 71%] Built target service-proxy
+[ 73%] Linking C static library libsovd_core.a
+[ 73%] Built target sovd_core
+[ 76%] Building C object CMakeFiles/sovd-gateway.dir/qnx-target/sovd-gateway/main.c.o
+[ 78%] Building C object CMakeFiles/sovd-gateway.dir/qnx-target/sovd-gateway/backend_qnx.c.o
+[ 80%] Linking C executable sovd-gateway
+[ 80%] Built target sovd-gateway
+[ 82%] Linking C static library libmonocypher.a
+[ 82%] Built target monocypher
+[ 84%] Building C object CMakeFiles/ota_lib.dir/qnx-target/ota-core/ota_engine.c.o
+[ 89%] Building C object CMakeFiles/ota_lib.dir/qnx-target/ota-core/ota_store.c.o
+[ 89%] Building C object CMakeFiles/ota_lib.dir/qnx-target/ota-core/ota_pkg.c.o
+[ 91%] Linking C static library libota_lib.a
+[ 91%] Built target ota_lib
+[ 93%] Building C object CMakeFiles/ota-core.dir/qnx-target/ota-core/main.c.o
+[ 95%] Building C object CMakeFiles/ota-core.dir/qnx-target/common/ecu_peer.c.o
+[ 97%] Building C object CMakeFiles/ota-core.dir/qnx-target/ota-core/platform_qnx.c.o
+[100%] Linking C executable ota-core
+[100%] Built target ota-core

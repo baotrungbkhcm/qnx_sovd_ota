@@ -1,0 +1,38 @@
+$ scenarios
+# started 2026-12-12T18:30:27+01:00
+PASS  discovery: 4 apps
+PASS  demo packages offered
+PASS  adas: answering on slot A, version 1.0.0
+PASS  bms: answering on slot A, version 1.0.0
+PASS  hvac: answering on slot A, version 1.0.0
+PASS  vcu: answering on slot A, version 1.0.0
+PASS  driving: bms-1.1.0 rejected (OTA-0010)
+PASS  driving: hvac-1.1.0 committed
+PASS  vehicle parked
+PASS  parked: bms-1.1.0 committed
+PASS  bms runs 1.1.0 after commit
+PASS  bms state handed over (SoC continues)
+PASS  adas-1.1.0-segv: rolled back with OTA-0020
+PASS  adas-1.1.0-segv: adas still on its previous version
+PASS  adas-1.1.0-segv: rollback time measured
+PASS  adas-1.1.0-hang: rolled back with OTA-0021
+PASS  adas-1.1.0-hang: adas still on its previous version
+PASS  adas-1.1.0-hang: rollback time measured
+PASS  adas-1.1.0-latency: rolled back with OTA-0022
+PASS  adas-1.1.0-latency: adas still on its previous version
+PASS  adas-1.1.0-latency: rollback time measured
+PASS  adas-1.1.0-leak: rolled back with OTA-0022
+PASS  adas-1.1.0-leak: adas still on its previous version
+PASS  adas-1.1.0-leak: rollback time measured
+PASS  adas-1.1.0-malicious: rolled back with SEC-0001
+PASS  adas-1.1.0-malicious: adas still on its previous version
+PASS  adas-1.1.0-malicious: rollback time measured
+PASS  vcu unaffected by the adas updates
+PASS  bms unaffected by the adas updates
+PASS  hvac unaffected by the adas updates
+PASS  adas faults stored
+PASS  tampered package rejected (OTA-0002)
+PASS  downgrade rejected (OTA-0003)
+PASS  audit trail records requests with client identity
+
+34/34 checks passed

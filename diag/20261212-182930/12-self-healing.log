@@ -1,0 +1,6 @@
+$ self_healing
+# started 2026-12-12T18:31:15+01:00
+hvac pid 7487509: SIGSEGV
+faults: ECU-0001 OTA-0002 OTA-0003 OTA-0026, new pid 7544853
+hvac pid 7544853: SIGSTOP (hang)
+faults: ECU-0001 OTA-0002 OTA-0003 OTA-0026 OTA-0027, pid now 7569441

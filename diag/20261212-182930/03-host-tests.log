@@ -1,0 +1,30 @@
+$ host_tests
+# started 2026-12-12T18:29:32+01:00
+Internal ctest changing into directory: /home/trung/Desktop/qnx_global_hackathon_2026/build-host
+Test project /home/trung/Desktop/qnx_global_hackathon_2026/build-host
+      Start  1: proto
+ 1/11 Test  #1: proto ............................   Passed    0.01 sec
+      Start  2: config
+ 2/11 Test  #2: config ...........................   Passed    0.01 sec
+      Start  3: state
+ 3/11 Test  #3: state ............................   Passed    1.03 sec
+      Start  4: sim
+ 4/11 Test  #4: sim ..............................   Passed    0.01 sec
+      Start  5: jtok
+ 5/11 Test  #5: jtok .............................   Passed    0.01 sec
+      Start  6: http
+ 6/11 Test  #6: http .............................   Passed    0.04 sec
+      Start  7: sovd
+ 7/11 Test  #7: sovd .............................   Passed    0.02 sec
+      Start  8: ota_pkg
+ 8/11 Test  #8: ota_pkg ..........................   Passed    0.12 sec
+      Start  9: ota_engine
+ 9/11 Test  #9: ota_engine .......................   Passed    2.40 sec
+      Start 10: json_valid
+10/11 Test #10: json_valid .......................   Passed    0.07 sec
+      Start 11: gateway_e2e
+11/11 Test #11: gateway_e2e ......................   Passed   10.77 sec
+
+100% tests passed, 0 tests failed out of 11
+
+Total Test time (real) =  14.53 sec

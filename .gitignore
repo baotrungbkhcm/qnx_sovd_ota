@@ -1,0 +1,6 @@
+build*/
+/stage/
+*.o
+*.a
+.vscode/
+keys/
